@@ -3,9 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#081321">
-<link rel="manifest" href="./manifest.webmanifest">
-<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<meta name="theme-color" content="#0b1b2c">
 <meta name="description" content="JapaBank — painel financeiro, solicitações, extratos e controle de parcelas.">
 <title>JapaBank</title>
 <style>
@@ -139,28 +137,9 @@ body{background:radial-gradient(ellipse at 12% 0%,#174b55 0,transparent 30%),rad
 #calculatorSection{scroll-margin-top:18px}
 #profileMenu .menu-separator{height:1px;background:#ffffff18;margin:2px 4px}
 #profileMenu button.menu-primary{border-color:#4e9d8c;color:#a9f0d4;background:#123b43}
+.gmail-open{display:block;text-decoration:none;text-align:center;margin-top:12px;border:1px solid #42617a;border-radius:13px;padding:13px;background:#132d43;color:#eaf7ff;font-weight:800}
 .extract-download{width:100%;margin-top:10px}
 @media(max-width:650px){.credit-limit-card{padding:17px;border-radius:19px}.limit-mark{width:46px;height:46px}}
-
-/* Fluxo principal enxuto: limite disponível + pedido de revisão */
-#clientApp > .hero, #clientApp main > .card{display:none!important}
-.limit-review-card{background:linear-gradient(145deg,#142f49,#10243a 65%,#123b42);border:1px solid #37627a;border-radius:24px;padding:24px;box-shadow:0 20px 50px #0004;margin:0 0 18px;position:relative;overflow:hidden}
-.limit-review-card:before{content:"";position:absolute;width:190px;height:190px;border-radius:50%;right:-75px;top:-95px;background:#5ce0b222;pointer-events:none}
-.limit-review-card h2{font-size:22px;margin:8px 0 7px;letter-spacing:-.5px}.limit-review-card p{font-size:13px;line-height:1.6;color:#b5c8d8;margin:0 0 16px}
-.limit-review-card textarea{width:100%;min-height:116px;resize:vertical;background:#091827;border:1px solid #35536c;border-radius:14px;color:#f4f8ff;padding:14px;font:inherit;font-size:14px;outline:none}.limit-review-card textarea:focus{border-color:#61dfba;box-shadow:0 0 0 3px #61dfba18}
-.limit-review-card .cta{margin-top:13px}.limit-review-note{font-size:11px!important;color:#91a9bd!important;margin:12px 0 0!important}
-.increase-request{border:1px solid #3a5a70;background:linear-gradient(145deg,#132b42,#0c2033);border-radius:16px;padding:16px;margin:12px 0;line-height:1.65;font-size:12px}.increase-request h3{margin:0 0 8px;color:#80e8c5;font-size:15px}.increase-request .status{display:inline-block;border:1px solid #4b7187;border-radius:99px;padding:4px 9px;margin:7px 0;font-size:10px;color:#bcebdc}
-@media(max-width:650px){.limit-review-card{padding:19px;border-radius:21px}}
-
-/* JapaBank Pix experience — front-end prepared for licensed Pix provider integration */
-.pix-hub{margin:18px 0 20px;padding:22px;border:1px solid #294b60;border-radius:24px;background:linear-gradient(145deg,#112c43,#0c1d30);box-shadow:0 18px 42px #0003}
-.pix-hub-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}.pix-hub-head h2{font-size:21px;margin:5px 0 0;letter-spacing:-.5px}.pix-status{font-size:10px;font-weight:800;letter-spacing:.5px;padding:7px 10px;border-radius:99px;background:#3b3020;color:#f4d59a;border:1px solid #8d7143}
-.pix-wallet{border:1px solid #2b7967;border-radius:19px;padding:18px;background:linear-gradient(120deg,#164d48,#103b42);margin-bottom:15px}.pix-wallet small{color:#b7d8d1;font-size:11px}.pix-wallet strong{display:block;font-size:28px;letter-spacing:-.8px;margin:5px 0}.pix-wallet p{margin:0;color:#b9d6d0;font-size:11px;line-height:1.5}
-.pix-actions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.pix-action{min-width:0;border:1px solid #2c4c62;background:#10283e;border-radius:16px;padding:13px 7px;color:#eef7ff;cursor:pointer;text-align:center;font:inherit}.pix-action .pix-action-icon{width:40px;height:40px;margin:0 auto 8px;border-radius:13px;display:grid;place-items:center;background:#174a4b;color:#8ce9c9;font-size:20px;font-weight:900}.pix-action b{display:block;font-size:11px}.pix-action small{display:block;font-size:9px;color:#9fb3c5;margin-top:4px}.pix-action:disabled{opacity:.55;cursor:not-allowed}
-.pix-notice{margin-top:14px;border:1px solid #5c5033;background:#302b20;color:#f0dfb6;padding:12px 13px;border-radius:13px;font-size:11px;line-height:1.55}.pix-recent{margin-top:17px}.pix-recent h3{font-size:14px;margin:0 0 9px}.pix-empty{padding:15px;border:1px dashed #36536b;border-radius:13px;color:#9fb2c4;font-size:11px;text-align:center}
-.pix-modal{display:none;position:fixed;inset:0;z-index:80;background:#020914d9;backdrop-filter:blur(8px);padding:16px;align-items:center;justify-content:center}.pix-modal-panel{width:min(100%,480px);max-height:92vh;overflow:auto;background:#101f30;border:1px solid #34536b;border-radius:23px;padding:22px;box-shadow:0 25px 80px #0009}.pix-modal-panel h2{margin:7px 0 8px;font-size:24px}.pix-modal-panel p{color:#aebfd0;font-size:12px;line-height:1.6}.pix-field{margin:13px 0}.pix-field label{display:block;font-size:10px;font-weight:800;letter-spacing:.7px;color:#c4d4e3;margin-bottom:7px}.pix-field input,.pix-field select,.pix-field textarea{width:100%;padding:14px;border-radius:12px;border:1px solid #34516a;background:#081827;color:#f4f8ff;font:inherit;outline:none}.pix-field input:focus,.pix-field textarea:focus{border-color:#5bdab4}.pix-result{display:none;padding:13px;border-radius:13px;background:#1b382f;border:1px solid #397b63;color:#c9f6df;font-size:12px;line-height:1.6;margin:12px 0}.pix-bottom-nav{display:flex;justify-content:space-around;gap:8px;margin:15px 0 0;padding:11px 5px;border:1px solid #29465d;border-radius:16px;background:#0c1d30}.pix-bottom-nav span{font-size:10px;color:#a9bbcd;text-align:center}.pix-bottom-nav b{display:block;font-size:17px;color:#83e5c3;margin-bottom:3px}
-@media(max-width:560px){.pix-hub{padding:16px;border-radius:19px}.pix-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.pix-wallet strong{font-size:25px}.pix-modal-panel{padding:18px}}
-
 </style>
 <style>
 
@@ -179,110 +158,40 @@ button,input,textarea{font:inherit}button{touch-action:manipulation}input,textar
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
 </style>
-<style>
 
-/* JapaBank — ajustes de navegação, calculadora e leitura de dívida */
-#clientApp > .hero{display:none!important}
-#clientApp main > .card:first-child{display:block!important}
-#clientApp main > .card:nth-child(2){display:none!important}
-#clientApp .spending-grid,#clientApp .module-grid{display:none!important}
-.limit-review-card{display:none}
-.limit-review-card.is-open{display:block;position:fixed;z-index:81;left:50%;top:50%;transform:translate(-50%,-50%);width:min(92vw,560px);max-height:86vh;overflow:auto;margin:0;box-shadow:0 30px 100px #000c}
-body.limit-review-visible:after{content:"";position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.76);backdrop-filter:blur(7px)}
-.limit-review-close{float:right;width:34px;height:34px;border:1px solid #ffffff24;border-radius:50%;background:#0a1d2d;color:#eaf8ff;font-size:23px;line-height:1;cursor:pointer}
-.profile-area{z-index:90}.profile-trigger{position:relative;z-index:92;width:50px;height:50px;border-radius:50%;background:linear-gradient(145deg,#d9ffed,#58d9b1);border:2px solid #8ce9c8;box-shadow:0 8px 24px #42d7ae35}.profile-trigger svg{fill:#103c3a}.profile-menu{z-index:95;right:0;top:60px}
-.calculator-card{border-color:rgba(100,220,185,.28);background:linear-gradient(155deg,#142e47,#0c2035);padding:22px}
-.calculator-card .summary{margin-top:16px}
-@media(max-width:650px){.limit-review-card.is-open{padding:19px}.profile-trigger{width:48px;height:48px}}
-
-
-/* JapaBank • extrato premium e solicitação de crédito */
-#calculatorSection,.calculator-card,#calculatorMenuButton{display:none!important}
-.request-credit-launch{display:block;width:100%;min-height:54px;margin:0 0 18px;font-size:15px;font-weight:900;letter-spacing:.1px}
-.request-credit-overlay{display:none;position:fixed;inset:0;z-index:90;background:rgba(2,9,17,.82);backdrop-filter:blur(9px);padding:16px;align-items:center;justify-content:center;overflow:auto}
-.request-credit-overlay.open{display:flex}
-#requestCreditCard{position:relative;width:min(100%,560px);max-height:92vh;overflow:auto;margin:auto;padding:25px;border:1px solid rgba(104,226,188,.3);background:linear-gradient(150deg,#142e46,#0a1c2e);box-shadow:0 28px 90px #0009}
-.request-credit-close{position:absolute;right:14px;top:12px;width:36px;height:36px;border:1px solid #547188;border-radius:12px;background:#10283c;color:#eafff6;font-size:24px;cursor:pointer}
-.request-amount-fields{padding:15px;margin:0 0 17px;border:1px solid rgba(105,220,185,.18);border-radius:17px;background:linear-gradient(145deg,#0b2032,#102a3b)}
-#historyModal{backdrop-filter:blur(9px)}#historyModal>.card{width:min(100%,560px)!important;padding:23px!important;border:1px solid rgba(105,220,185,.25);background:linear-gradient(150deg,#142d45,#091b2c);box-shadow:0 28px 90px #0009}
-.statement-item{padding:16px;margin:12px 0;border:1px solid rgba(152,195,218,.18);border-radius:18px;background:linear-gradient(145deg,#142d43,#0b1e30);box-shadow:0 12px 28px #0002}
-.statement-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.statement-label{font-size:9px;font-weight:850;letter-spacing:1.2px;color:#8eafc4}.statement-top h3{margin:5px 0 0;font-size:16px;color:#f2fff9}.statement-status{font-size:10px;font-weight:900;padding:6px 9px;border-radius:99px;background:#ffffff0b;border:1px solid currentColor;white-space:nowrap}
-.statement-values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:15px 0 12px}.statement-values div{padding:10px;border-radius:12px;background:#071a2b;border:1px solid #ffffff0c;min-width:0}.statement-values small,.statement-values strong{display:block}.statement-values small{font-size:9px;color:#9db5c7;margin-bottom:5px}.statement-values strong{font-size:12px;color:#f0fff8;overflow-wrap:anywhere}
-.statement-payment{display:flex;justify-content:space-between;padding:10px 2px;border-top:1px solid #ffffff14;border-bottom:1px solid #ffffff14;font-size:11px;color:#a9c0d1}.statement-payment strong{font-size:11px}.statement-dates{margin-top:12px;font-size:11px;color:#d6e7f0}.statement-dates>strong{display:block;margin-bottom:6px;color:#8de7c5}.statement-detail-button{width:100%;margin-top:14px}
-#acceptedDetailModal>.card{background:linear-gradient(150deg,#142d45,#091b2c);border:1px solid rgba(105,220,185,.25)}
-@media(max-width:480px){#requestCreditCard{padding:20px 16px}.statement-values{gap:5px}.statement-values div{padding:8px 6px}.statement-values strong{font-size:11px}.statement-top{gap:6px}}
-
-</style>
-<style>
-/* JapaBank — visual leve, limpo e responsivo */
-:root{color-scheme:light;--jb-ink:#172b3b;--jb-muted:#65788a;--jb-line:#e3eaf0;--jb-shadow:0 8px 24px rgba(26,48,68,.07)}
-html{background:#f4f7fa}body{background:#f4f7fa!important;color:var(--jb-ink)!important;padding:20px 14px 36px!important;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:0!important}
-.wrap{max-width:1080px}.top{margin:4px 0 20px}.brandname{color:#18334a}.brandname span{color:#168b70}.secure{background:#fff;color:#587083;border:1px solid var(--jb-line)}
-.hero{background:#fff!important;border:1px solid var(--jb-line)!important;border-radius:20px!important;box-shadow:var(--jb-shadow)!important;padding:24px!important}.hero h1{color:#18334a}.hero p,.hint,.foot,.auth-note{color:var(--jb-muted)!important}.eyebrow{color:#168b70!important}
-.card,.auth-card,.calculator-card,.module-card,.spending-card,.statement-item,.request-card,.history-item,.account-card,.modal-panel,#historyModal>.card,#acceptedDetailModal>.card,#requestCreditCard{background:#fff!important;color:var(--jb-ink)!important;border:1px solid var(--jb-line)!important;border-radius:18px!important;box-shadow:var(--jb-shadow)!important}
-.card{padding:21px!important}.auth-card{padding:26px!important}.auth-card h1,.module-card h3,.request-card h3,.statement-top h3{color:#18334a!important}.auth-card p,.module-card p,.statement-dates,.statement-payment{color:#607487!important}
-.label,.field label{color:#425b70!important}.field input,.amountbox,.password-wrap,#dueDates,.request-amount-fields{background:#f7f9fb!important;color:#18334a!important;border:1px solid #dce5ec!important;border-radius:12px!important}.field input::placeholder{color:#8b9baa!important}.amountbox input{color:#18334a!important}.currency{color:#168b70!important}.field input:focus,.amountbox:focus-within,.password-wrap:focus-within{border-color:#36a98a!important;box-shadow:0 0 0 3px #36a98a18!important}
-.choice,.secondary,.navbar button,.owner-toolbar button,.module-actions button,.eye-btn{background:#f5f8fa!important;color:#29465c!important;border:1px solid #dce5ec!important;box-shadow:none!important}.choice.active{background:#e5f5ef!important;color:#126b55!important;border-color:#55b99a!important;box-shadow:inset 0 0 0 1px #55b99a!important}.choice small{color:#718497!important}
-.summary{background:#e5f5ee!important;color:#164d3d!important;border:1px solid #cce9dc!important;box-shadow:none!important}.summary .sumsub{color:#426b5e!important}.breakdown{border-color:#c8dfd5!important}
-.cta{background:#168b70!important;color:#fff!important;border:0!important;border-radius:12px!important;box-shadow:none!important}.cta:hover{background:#11765f!important;transform:translateY(-1px)}.text-button,.wa{color:#168b70!important}.consent{color:#526b7d!important}.consent input{accent-color:#168b70!important}
-.navbar button:hover,.secondary:hover,.owner-toolbar button:hover{background:#e9f4f0!important;border-color:#8bcbb5!important}.profile-trigger{box-shadow:none!important}.profile-menu{background:#fff!important;border:1px solid var(--jb-line)!important;box-shadow:var(--jb-shadow)!important}.profile-menu button{color:#29465c!important}.modal-panel{color:#18334a!important}
-.client-finance{background:#e7f4ef!important;color:#174c3d!important;border:1px solid #d1e9de!important;box-shadow:none!important}.finance-kicker,.finance-caption,.finance-meta>span:last-child,.finance-bottom small,.finance-bottom strong,.finance-total{color:#174c3d!important}.finance-icon{background:#d4eee3!important;color:#16775e!important}.finance-divider{background:#c8e1d6!important}.invoice-row,.statement-values div,.stat-tile,.history-empty{background:#f6f9fb!important;color:#29465c!important;border:1px solid #e4ebf0!important}.invoice-row strong,.statement-values strong,.stat-tile strong{color:#18334a!important}.invoice-row small,.statement-values small,.stat-tile small{color:#687e90!important}
-.owner-section-title{color:#18334a!important}.owner-toolbar{background:#f6f9fb!important;border:1px solid var(--jb-line)!important}.stat-tile{box-shadow:none!important}.request-card h3{color:#168b70!important}.pill-info{background:#e8f5ef!important;color:#16775e!important}.statement-label{color:#168b70!important}.statement-status{background:#f5f8fa!important}.statement-top h3{color:#18334a!important}.statement-payment,.statement-dates{border-color:#e4ebf0!important}.error{color:#a33b3b!important;background:#fff5f4!important;border-color:#f0d4d1!important}
-.request-credit-overlay{background:rgba(18,36,52,.48)!important;backdrop-filter:blur(4px)!important}#historyModal{backdrop-filter:blur(4px)!important}.limit-review-card.is-open{box-shadow:0 20px 60px rgba(20,40,58,.2)!important}body.limit-review-visible:after{background:rgba(24,43,59,.38)!important;backdrop-filter:blur(4px)!important}
-button,input,textarea{font:inherit}button{touch-action:manipulation}::selection{background:#bce8d7;color:#173b30}
-@media(max-width:650px){body{padding:12px 10px 28px!important}.hero{padding:19px!important;border-radius:16px!important}.card{padding:16px!important;border-radius:16px!important}.auth-card{padding:21px!important;border-radius:18px!important}.top{margin-bottom:15px}.client-finance{padding:17px!important}.request-credit-overlay{padding:9px!important}#requestCreditCard{padding:20px 15px!important}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
-
-</style>
-<style>
-/* JapaBank — ajuste de contraste, limite e modal no tema escuro */
-#clientApp{color:#edf4f7}
-.credit-limit-card{background:#101f30!important;border:1px solid #263b50!important;box-shadow:0 10px 28px rgba(0,0,0,.18)!important}
-.limit-review-card,.limit-review-card.is-open{background:#101f30!important;border:1px solid #2a4055!important;box-shadow:0 22px 65px rgba(0,0,0,.42)!important;color:#f2f6fa}
-.limit-review-card p{color:#b5c3d0!important}.limit-review-card textarea{background:#0a1624!important;border:1px solid #30465a!important;color:#f3f7fa!important}
-.limit-review-card .label{color:#a9bac8!important}.limit-review-card .cta{background:#16866e!important;color:white!important;box-shadow:none!important}
-body.limit-review-visible:after{background:rgba(0,0,0,.78)!important;backdrop-filter:blur(5px)!important}
-#requestCreditOverlay .card,#requestCreditCard{background:#101f30!important;color:#f2f6fa!important;border-color:#2a4055!important}
-#requestCreditCard p,#requestCreditCard .hint,#requestCreditCard .label{color:#b5c3d0!important}
-#requestCreditCard .amountbox,#requestCreditCard input{background:#0a1624!important;color:#f3f7fa!important}
-#requestCreditCard #dueDates{background:#0a1624!important}
-.profile-limit-summary{padding:10px 12px;margin:4px 0 8px;border-radius:10px;background:#142a3d;color:#9fe7ce;font-size:12px;font-weight:750}
-#profileMenu{background:#101f30!important;border:1px solid #2a4055!important;color:#edf4f7!important}
-#profileMenu button{color:#e5edf3!important}
-#sendLimitIncrease:disabled{opacity:.65;cursor:wait}
-@media(max-width:650px){.limit-review-card.is-open{width:calc(100vw - 28px)!important;max-height:84dvh!important;padding:18px!important}.limit-review-card textarea{min-height:110px}}
-</style>
-
-<style id="japabank-full-dark-theme">
-/* Tema escuro uniforme do JapaBank */
-:root{color-scheme:dark;--jb-ink:#edf3f8;--jb-muted:#a8b8c8;--jb-line:#293b4e;--jb-shadow:0 12px 34px rgba(0,0,0,.28)}
-html,body{background:#081321!important;color:#edf3f8!important;color-scheme:dark!important}
-body{background:radial-gradient(ellipse at 85% 0%,#142c3d 0%,transparent 38%),linear-gradient(160deg,#07111e,#0a1928 55%,#081321)!important}
-body,body *{scrollbar-color:#34495d #0b1826}
-.hero,.card,.auth-card,.calculator-card,.module-card,.spending-card,.modal-panel,#historyModal>.card,#acceptedDetailModal>.card,#requestCreditCard,.limit-review-card,.limit-review-card.is-open,.request-card,.history-item,.account-card,.statement-item{background:#101f30!important;color:#edf3f8!important;border-color:#293d52!important;box-shadow:0 12px 34px rgba(0,0,0,.28)!important}
-.hero h1,.auth-card h1,.module-card h3,.statement-top h3,.owner-section-title,#clientApp h1,#clientApp h2,#ownerApp h1,#ownerApp h2{color:#f2f6fa!important}
-.hero p,.auth-card p,.module-card p,.hint,.foot,.auth-note,.statement-dates,.statement-payment,.modal-panel p{color:#afbfce!important}
-.label,.field label,.label,.consent,.request-card p,.history-item,.account-card{color:#c3d0dc!important}
-.field input,.amountbox,.password-wrap,#dueDates,.request-amount-fields,.limit-review-card textarea,#requestCreditCard input,#requestCreditCard textarea{background:#091827!important;color:#f2f6fa!important;border:1px solid #344b61!important}
-.amountbox input{color:#f2f6fa!important}.field input::placeholder{color:#8295a8!important}
-.choice,.secondary,.navbar button,.owner-toolbar button,.module-actions button,.eye-btn,.profile-menu{background:#14283b!important;color:#eaf1f7!important;border-color:#34495e!important}
-.choice small{color:#aab9c8!important}.choice.active{background:#174438!important;color:#d8fff0!important;border-color:#42bd91!important}
-.summary,.client-finance{background:linear-gradient(145deg,#153c35,#102e31)!important;color:#e5fff4!important;border:1px solid #286052!important}.summary .sumsub,.finance-kicker,.finance-caption,.finance-meta>span:last-child,.finance-bottom small,.finance-bottom strong,.finance-total{color:#c3e5d7!important}.breakdown,.finance-divider{border-color:#345c52!important;background-color:transparent!important}
-.cta{background:#168b70!important;color:#fff!important}.text-button,.wa,.eyebrow,.statement-label{color:#69dcb5!important}
-.consent{color:#d0dbe5!important}.consent input{accent-color:#27b889!important}
-.profile-menu button{color:#eaf1f7!important}.invoice-row,.statement-values div,.stat-tile,.history-empty,.owner-toolbar{background:#0b1a29!important;color:#dce6ef!important;border-color:#2a3d51!important}.invoice-row strong,.statement-values strong,.stat-tile strong{color:#f0f5fa!important}.invoice-row small,.statement-values small,.stat-tile small{color:#a8b8c8!important}
-.error{color:#ffc1bb!important;background:#3a2027!important;border-color:#71414a!important}
-.request-credit-overlay{background:rgba(0,0,0,.76)!important;backdrop-filter:blur(5px)!important}
-#legalModal{background:rgba(0,0,0,.88)!important;backdrop-filter:blur(7px)!important;padding:12px!important;z-index:99999!important;align-items:center!important;justify-content:center!important;overscroll-behavior:contain!important}
-#legalModal>.card{position:relative!important;width:min(100%,480px)!important;max-height:min(88dvh,760px)!important;overflow-y:auto!important;overscroll-behavior:contain!important;background:#101f30!important;color:#edf3f8!important;border:1px solid #30475d!important;border-radius:22px!important;padding:22px!important;box-shadow:0 24px 80px rgba(0,0,0,.62)!important}
-#legalModal h2{color:#f5f8fb!important}#legalModal p{color:#cbd7e2!important}#legalModal .consent{display:flex!important;align-items:flex-start!important;gap:12px!important;padding:13px!important;margin:16px 0!important;background:#0b1a29!important;border:1px solid #344b61!important;border-radius:12px!important;font-size:13px!important;line-height:1.55!important}#legalModal .consent input{width:21px!important;height:21px!important;min-width:21px!important;margin:1px 0 0!important;accent-color:#27b889!important}#agreeContinue:disabled{opacity:.55!important;cursor:wait!important}#legalModal p{color:#c2cfdb!important}#legalTermsSummary{background:#0a1928!important;color:#dce7f0!important;border:1px solid #30465b!important;border-radius:15px!important;padding:14px!important}#legalTermsSummary *{color:inherit!important}#legalModal .consent{color:#e0e8ef!important}#legalModal .consent span{color:#e0e8ef!important}#legalModal button:last-child{background:#14283b!important;color:#eaf1f7!important;border-color:#34495e!important}
-#historyModal>.card,#acceptedDetailModal>.card{background:#101f30!important}
-::selection{background:#1d765d;color:#fff}
-@media(max-width:650px){#legalModal{align-items:center!important;padding:10px!important}#legalModal>.card{max-height:86dvh!important;padding:19px 16px!important;border-radius:19px!important}}
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="JapaBank">
+\n
+<style id="japabank-premium-motion">
+:root{--jb-ease:cubic-bezier(.2,.8,.2,1)}
+.brand-symbol,.logo,.auth-logo{background-image:url('./icons/icon-512.png')!important;background-size:cover!important;background-position:center!important;color:transparent!important;text-shadow:none!important;position:relative;overflow:hidden}
+.brand-symbol{font-size:0!important}
+.brand-symbol::after,.logo::after,.auth-logo::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(125deg,rgba(255,255,255,.22),transparent 38%,rgba(255,255,255,.04));pointer-events:none}
+body{animation:jbPageIn .65s var(--jb-ease) both}
+@keyframes jbPageIn{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+.auth-card,.card,.hero,.module-card,.spending-card,.request-card,.history-item,.stat-tile{animation:jbCardIn .55s var(--jb-ease) both}
+@keyframes jbCardIn{from{opacity:0;transform:translateY(14px) scale(.99)}to{opacity:1;transform:translateY(0) scale(1)}}
+button{transition:transform .18s var(--jb-ease),filter .18s,border-color .18s,box-shadow .18s!important}
+button:active{transform:scale(.975)!important;filter:brightness(1.12)}
+.cta{position:relative;overflow:hidden}.cta::after{content:"";position:absolute;top:-60%;left:-70%;width:45%;height:220%;transform:rotate(25deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.32),transparent);animation:jbShine 4.8s ease-in-out infinite}
+@keyframes jbShine{0%,65%{left:-70%}85%,100%{left:140%}}
+.logo,.auth-logo{box-shadow:0 8px 28px rgba(62,213,171,.25),0 0 0 5px rgba(85,214,174,.055)}
+.jb-splash{position:fixed;z-index:99999;inset:0;display:grid;place-items:center;background:radial-gradient(circle at 50% 42%,#174b50,#081523 62%,#050d18);transition:opacity .55s ease,visibility .55s ease}
+.jb-splash.hide{opacity:0;visibility:hidden;pointer-events:none}.jb-splash-inner{display:grid;justify-items:center;gap:18px;animation:jbSplashIn .75s var(--jb-ease) both}.jb-splash img{width:112px;height:112px;border-radius:28px;box-shadow:0 18px 60px #31d6a744;animation:jbFloat 2s ease-in-out infinite}.jb-splash strong{font-size:23px;letter-spacing:2px;color:#eafff7}.jb-splash small{font-size:10px;letter-spacing:2.5px;color:#8fe7c8;text-transform:uppercase}.jb-loader{width:112px;height:3px;border-radius:99px;background:#ffffff20;overflow:hidden}.jb-loader:after{content:"";display:block;width:42%;height:100%;border-radius:99px;background:#78e6c0;animation:jbLoad 1.1s ease-in-out infinite}
+@keyframes jbSplashIn{from{opacity:0;transform:translateY(16px) scale(.96)}to{opacity:1;transform:none}}@keyframes jbFloat{50%{transform:translateY(-7px)}}@keyframes jbLoad{from{transform:translateX(-110%)}to{transform:translateX(260%)}}
+#jbAlertButton{position:fixed;z-index:9000;right:15px;bottom:15px;border:1px solid #70e5c1;border-radius:99px;padding:12px 16px;background:linear-gradient(120deg,#c7f8df,#57d9b0);color:#062b25;font-weight:850;box-shadow:0 10px 32px #0007;font-size:12px}#jbAlertButton.enabled{background:#123d39;color:#b9f4d9;border-color:#4ccda7}
+.jb-toast{position:fixed;z-index:100000;left:50%;bottom:78px;transform:translate(-50%,18px);opacity:0;pointer-events:none;padding:12px 16px;border:1px solid #5bdab4;border-radius:14px;background:#102c3d;color:#effff8;box-shadow:0 14px 36px #0008;font-size:12px;font-weight:750;transition:.25s;max-width:calc(100vw - 32px);text-align:center}.jb-toast.show{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){.jb-splash-inner,.jb-splash img,.jb-loader:after,.cta:after{animation:none!important}body,.auth-card,.card,.hero{animation:none!important}}
 </style>
 
 </head>
 <body>
+<div class="jb-splash" id="jbSplash" aria-label="Abrindo JapaBank"><div class="jb-splash-inner"><img src="./icons/icon-512.png" alt="JapaBank"><strong>JAPABANK</strong><small>Sua experiência financeira</small><div class="jb-loader"></div></div></div>
+<div class="jb-toast" id="jbToast" role="status" aria-live="polite"></div>
 
 <section id="loginScreen" class="auth-screen">
   <div class="auth-card">
@@ -315,7 +224,6 @@ body,body *{scrollbar-color:#34495d #0b1826}
       <div class="field"><label class="label" for="registerName">NOME COMPLETO</label><input id="registerName" type="text" autocomplete="name" placeholder="Nome e sobrenome"></div>
       <div class="field"><label class="label" for="registerEmail">E-MAIL</label><input id="registerEmail" type="email" autocomplete="email" placeholder="Seu e-mail"></div>
       <div class="field"><label class="label" for="registerCpf">CPF</label><input id="registerCpf" type="text" placeholder="CPF ou identificador de teste"></div>
-      <div class="field"><label class="label" for="registerPhone">CELULAR COM DDD</label><input id="registerPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(91) 99999-9999"><small class="hint">Usaremos este número na futura etapa de confirmação pelo WhatsApp.</small></div>
       <div class="field"><label class="label" for="registerPassword">CRIE UMA SENHA</label><div class="password-wrap"><input id="registerPassword" type="password" autocomplete="new-password" placeholder="Mínimo de 8 caracteres"><button class="eye-btn" type="button" data-toggle-password="registerPassword" aria-label="Mostrar senha">◉</button></div></div>
       <div class="field"><label class="label" for="registerPassword2">CONFIRME A SENHA</label><div class="password-wrap"><input id="registerPassword2" type="password" autocomplete="new-password" placeholder="Digite a senha novamente"><button class="eye-btn" type="button" data-toggle-password="registerPassword2" aria-label="Mostrar senha">◉</button></div></div>
     </div>
@@ -336,8 +244,8 @@ body,body *{scrollbar-color:#34495d #0b1826}
     <div class="mail-orbit"><div class="mail-icon">✉</div><i></i><i></i><i></i></div>
     <div class="eyebrow">Só mais uma etapa</div>
     <h1>Confirme seu e-mail</h1>
-    <p>Enviamos uma mensagem de confirmação para o endereço informado. Abra o aplicativo de e-mail que você utiliza e toque no link <strong>Confirmar meu e-mail</strong>. Depois, volte ao JapaBank e entre na sua conta.</p>
-    <div class="verify-steps"><div><b>1</b><span>Abra seu aplicativo de e-mail.</span></div><div><b>2</b><span>Procure a mensagem do Firebase / JapaBank.</span></div><div><b>3</b><span>Toque no link de confirmação e faça login.</span></div></div>
+    <p>Enviamos uma mensagem de confirmação para o endereço informado. Abra o Gmail e toque no link <strong>Confirmar meu e-mail</strong>. Depois, volte ao JapaBank e entre na sua conta.</p>
+    <div class="verify-steps"><div><b>1</b><span>Abra sua caixa de entrada do Gmail.</span></div><div><b>2</b><span>Procure o e-mail do Firebase / JapaBank.</span></div><div><b>3</b><span>Toque no link de confirmação e faça login.</span></div></div><a class="gmail-open" href="https://mail.google.com/" target="_blank" rel="noopener">✉ Abrir Gmail</a>
     <div class="verify-note">Não recebeu? Confira as pastas Spam e Promoções. O Firebase envia um link seguro; esta versão ainda não utiliza código numérico de 6 dígitos.</div>
     <div class="auth-actions"><button class="cta" id="verifyBackLogin" type="button">Ir para o login</button></div>
     <p class="auth-note">Proteção de acesso • JapaBank</p>
@@ -394,17 +302,16 @@ body,body *{scrollbar-color:#34495d #0b1826}
     <section class="module-card" id="ownerCreditPolicy" style="margin-top:16px">
       <span class="pill-info">POLÍTICA DE CRÉDITO E ATRASO</span>
       <h3 style="margin-top:10px">Encargos transparentes</h3>
-      <p style="color:var(--muted);font-size:12px;line-height:1.6">Taxa diária sugerida: 0,30%, calculada de forma simples sobre o valor original da parcela vencida (R$ 0,30 por dia para cada R$ 100,00 em atraso). Não há juros sobre juros. A taxa fica pré-configurada, mas DESATIVADA até revisão jurídica dos limites aplicáveis e confirmação do responsável. Só será aplicada a novos contratos, com informação clara e aceite específico do cliente.</p>
+      <p style="color:var(--muted);font-size:12px;line-height:1.6">Configure apenas encargos previamente informados e aceitos no contrato. O JapaBank não copia a fórmula proprietária do Mercado Pago. Não ative juros ou multa sem validar os limites legais aplicáveis ao tipo de operação.</p>
       <div class="fields">
         <div class="field"><label class="label" for="lateFeePercent">MULTA ÚNICA POR ATRASO (%)</label><input id="lateFeePercent" type="number" min="0" max="100" step="0.01" value="0"></div>
-        <div class="field"><label class="label" for="lateDailyPercent">JUROS DE MORA POR DIA (%)</label><input id="lateDailyPercent" type="number" min="0" max="1" step="0.001" value="0.30"></div>
+        <div class="field"><label class="label" for="lateMonthlyPercent">JUROS DE MORA AO MÊS (%)</label><input id="lateMonthlyPercent" type="number" min="0" max="100" step="0.01" value="0"></div>
         <div class="field"><label class="label" for="lateGraceDays">DIAS DE TOLERÂNCIA</label><input id="lateGraceDays" type="number" min="0" max="30" step="1" value="0"></div>
       </div>
       <label class="consent"><input type="checkbox" id="lateChargesEnabled"><span>Ativar cálculo simples de encargos após o prazo de tolerância (somente para novos contratos com aceite registrado).</span></label>
       <div class="module-actions"><button type="button" id="saveCreditPolicy">Salvar política</button><span id="creditPolicyStatus" style="font-size:11px;color:var(--muted)">Política ainda não configurada.</span></div>
     </section>
     <section id="ownerRequestsSection"><h2 class="owner-section-title">Solicitações dos clientes</h2><div id="ownerRequests"></div></section>
-    <section id="ownerLimitIncreaseSection"><h2 class="owner-section-title">Pedidos de aumento de limite</h2><p style="color:var(--muted);font-size:13px;line-height:1.5">Mensagens enviadas pelos clientes com a justificativa para revisar o limite disponível.</p><div id="ownerLimitIncreaseRequests"><div class="history-empty">Carregando solicitações…</div></div></section>
     <section id="ownerTrashSection" style="display:none"><h2 class="owner-section-title">Lixeira de solicitações</h2><p style="color:var(--muted);font-size:13px">Solicitações movidas para cá podem ser restauradas ou excluídas permanentemente.</p><div id="ownerTrash"></div></section>
     <p class="auth-note">Painel administrativo conectado ao Firebase.</p>
   </div>
@@ -412,33 +319,9 @@ body,body *{scrollbar-color:#34495d #0b1826}
 
 <div class="wrap" id="clientApp" style="display:none">
 
-<header class="top"><div class="brand"><div class="logo brand-symbol">JB</div><div class="brandname brand-word">JAPA<span>BANK</span><small>SEU DINHEIRO, SEU CONTROLE</small></div></div><div class="profile-area"><button class="profile-trigger" id="profileMenuToggle" type="button" aria-label="Abrir menu do perfil" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4.2 4.2 0 1 0 0-8.4A4.2 4.2 0 0 0 12 12Zm0 2c-4.15 0-7.5 2.12-7.5 4.75V21h15v-2.25C19.5 16.12 16.15 14 12 14Z"/></svg></button><div class="profile-menu" id="profileMenu"><div class="profile-label" id="profileMenuName">Minha conta</div><div class="profile-limit-summary" id="profileLimitSummary">Limite disponível: —</div><button type="button" id="profileStatementButton">▤ &nbsp;Extrato e movimentações</button><button type="button" id="limitReviewMenuButton" class="menu-primary">＋ &nbsp;Solicitar aumento de limite</button><button type="button" id="historyButton">▤ &nbsp;Minhas solicitações</button><button type="button" id="profileHelp">✦ &nbsp;Preciso de ajuda</button><button type="button" class="logout-choice" id="logoutButton">↪ &nbsp;Sair da conta</button></div></div></header>
+<header class="top"><div class="brand"><div class="logo brand-symbol">JB</div><div class="brandname brand-word">JAPA<span>BANK</span><small>SEU DINHEIRO, SEU CONTROLE</small></div></div><div class="profile-area"><button class="profile-trigger" id="profileMenuToggle" type="button" aria-label="Abrir menu do perfil" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4.2 4.2 0 1 0 0-8.4A4.2 4.2 0 0 0 12 12Zm0 2c-4.15 0-7.5 2.12-7.5 4.75V21h15v-2.25C19.5 16.12 16.15 14 12 14Z"/></svg></button><div class="profile-menu" id="profileMenu"><div class="profile-label" id="profileMenuName">Minha conta</div><button type="button" class="menu-primary" id="openCalculator">▦ &nbsp;Calculadora</button><button type="button" id="historyButton">▤ &nbsp;Extrato e solicitações</button><button type="button" id="gmailButton">✉ &nbsp;Abrir Gmail</button><button type="button" id="profileHelp">✦ &nbsp;Preciso de ajuda</button><button type="button" class="logout-choice" id="logoutButton">↪ &nbsp;Sair da conta</button></div></div></header>
 <div class="client-topline"><h1 class="client-greeting" id="welcomeGreeting">Boa tarde<span>Bem-vindo ao seu espaço financeiro</span></h1></div>
 <section class="credit-limit-card" aria-live="polite"><div><small>Seu limite disponível</small><strong id="clientCreditLimit">R$ 150,00</strong><p id="clientCreditHint">Limite inicial • aumente R$ 50 a cada solicitação paga em dia.</p></div><div class="limit-mark">JB</div></section>
-<button type="button" class="cta request-credit-launch" id="openCreditRequest">＋ &nbsp;Solicitar crédito</button>
-<section class="limit-review-card" id="limitReviewCard" aria-labelledby="limitReviewTitle">
- <button type="button" class="limit-review-close" id="closeLimitReview" aria-label="Fechar">×</button><span class="eyebrow">REVISÃO DE CRÉDITO</span><h2 id="limitReviewTitle">Precisa de um limite maior?</h2>
- <p>Conte ao responsável por que você precisa de um aumento. Sua mensagem será enviada para análise no painel administrativo. O limite atual não muda automaticamente.</p>
- <label class="label" for="limitIncreaseReason">SUA JUSTIFICATIVA</label>
- <textarea id="limitIncreaseReason" maxlength="1200" placeholder="Explique o motivo do aumento e qual limite seria adequado para sua necessidade…"></textarea>
- <button type="button" class="cta" id="sendLimitIncrease">Enviar pedido de aumento&nbsp; →</button>
- <div class="error" id="limitIncreaseError" role="alert"></div>
- <p class="limit-review-note">O envio não garante aprovação. O responsável analisará seu pedido e poderá atualizar o status no aplicativo.</p>
- <div id="myLimitIncreaseStatus" style="margin-top:12px"></div>
-</section>
-<section class="pix-hub" id="pixHub" aria-labelledby="pixHubTitle">
- <div class="pix-hub-head"><div><span class="eyebrow">JAPABANK • PIX</span><h2 id="pixHubTitle">Seu espaço Pix</h2></div><span class="pix-status">INTEGRAÇÃO PENDENTE</span></div>
- <div class="pix-wallet"><small>Carteira JapaBank</small><strong>Disponibilidade não conectada</strong><p>O saldo real aparecerá aqui quando a conta transacional estiver integrada a um provedor financeiro.</p></div>
- <div class="pix-actions">
-  <button class="pix-action" type="button" data-pix-action="mini-banker"><span class="pix-action-icon">✦</span><b>Falar com mini banqueiro</b><small>Atendimento e crédito</small></button>
-  <button class="pix-action" type="button" data-pix-action="receive"><span class="pix-action-icon">↓</span><b>Receber Pix</b><small>Minha chave</small></button>
-  <button class="pix-action" type="button" data-pix-action="copy"><span class="pix-action-icon">▣</span><b>Copiar chave</b><small>Área Pix</small></button>
-  <button class="pix-action" type="button" data-pix-action="receipts"><span class="pix-action-icon">▤</span><b>Comprovantes</b><small>Histórico</small></button>
- </div>
- <div class="pix-notice"><strong>Ambiente em preparação:</strong> ainda não é possível enviar, receber ou confirmar dinheiro por esta tela. A operação real será liberada após integração com um participante Pix e validação de segurança.</div>
- <div class="pix-recent"><h3>Atividade Pix</h3><div class="pix-empty" id="pixRecentEmpty">Nenhuma transação Pix confirmada. Comprovantes oficiais só serão emitidos após confirmação do provedor.</div></div>
- <div class="pix-bottom-nav"><span><b>⌂</b>Início</span><span><b>✦</b>Pix</span><span><b>▤</b>Extrato</span><span><b>♙</b>Perfil</span></div>
-</section>
 <section class="client-finance" id="clientFinance" aria-live="polite"><div class="finance-head"><div><span class="finance-kicker">VISÃO GERAL</span><div class="finance-caption">Total em aberto</div></div><span class="finance-icon">✦</span></div><div class="finance-total" id="clientDebtTotal">R$ 0,00</div><div class="finance-meta"><span id="clientDebtStatus" class="finance-status status-ok">Tudo em dia</span><span id="clientDebtCount">Nenhuma fatura em aberto</span></div><div class="finance-divider"></div><div class="finance-bottom"><div><small>Em atraso</small><strong id="clientOverdueTotal">R$ 0,00</strong></div><div><small>Próximo vencimento</small><strong id="clientNextDue">—</strong></div></div><div id="clientInvoiceList" class="invoice-list"></div></section>
 <section class="spending-grid" aria-label="Estatísticas financeiras">
  <article class="spending-card"><span class="mini-icon">↗</span><small>Total contratado</small><strong id="clientSpentTotal">R$ 0,00</strong><em>Crédito aprovado</em></article>
@@ -447,12 +330,24 @@ body,body *{scrollbar-color:#34495d #0b1826}
 </section>
 <section class="module-grid" aria-label="Ferramentas da conta">
  <article class="module-card"><span class="pill-info">CENTRAL DA CONTA</span><h3 style="margin-top:10px">Notificações</h3><p>Vencimentos próximos, parcelas em atraso e atualizações das suas solicitações.</p><div id="clientNoticeList" class="notice-list"><div class="notice-item">Carregando suas notificações…</div></div></article>
- <article class="module-card"><span class="pill-info">CONTROLE</span><h3 style="margin-top:10px">Seu resumo financeiro</h3><p>Consulte e exporte um resumo das suas solicitações e pagamentos.</p><div class="module-actions"><button type="button" id="clientExportReport">Baixar extrato completo</button><button type="button" id="clientSettingsButton">Configurações</button></div></article>
+ <article class="module-card"><span class="pill-info">CONTROLE</span><h3 style="margin-top:10px">Seu resumo financeiro</h3><p>Consulte e exporte um resumo das suas solicitações e pagamentos.</p><div class="module-actions"><button type="button" id="clientExportReport">Baixar meu relatório</button><button type="button" id="clientSettingsButton">Configurações</button></div></article>
 </section>
 <section class="hero"><div class="eyebrow">Simples • rápido • transparente</div><h1>Qual valor você<br>precisa solicitar?</h1><p>Simule seu pedido, confira os custos e os vencimentos antes de enviar para análise.</p></section>
 <main>
-<section class="card calculator-card" id="calculatorSection" aria-labelledby="calculatorTitle">
-<div class="eyebrow" style="margin-bottom:8px">SIMULAÇÃO</div><h2 id="calculatorTitle" style="font-size:21px;margin:0 0 14px">Calculadora de parcelas</h2>
+<section class="card">
+<label class="label" for="amount">VALOR QUE DESEJA SOLICITAR</label>
+<div class="amountbox"><span class="currency">R$</span><input id="amount" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0,00" value=""></div>
+<div class="hint">Informe o valor em reais. O envio é uma solicitação e depende de aprovação.</div>
+<label class="label">ESCOLHA O PRAZO DE PAGAMENTO</label>
+<div class="choices">
+<button type="button" class="choice active" data-n="1"><strong>1x</strong><small>À vista</small></button>
+<button type="button" class="choice" data-n="2"><strong>2x</strong><small>Parcelado</small></button>
+<button type="button" class="choice" data-n="3"><strong>3x</strong><small>Parcelado</small></button>
+</div>
+<div id="dueDates" style="margin-top:16px;background:#071f19;border:1px solid var(--line);border-radius:15px;padding:13px">
+  <div class="label" style="margin-bottom:6px">PREVISÃO DOS VENCIMENTOS</div>
+  <div id="duePreview" style="font-size:12px;line-height:1.8;color:#d6e8df">A primeira parcela vence no mesmo dia do próximo mês. As demais vencem no mesmo dia dos meses seguintes.</div>
+</div>
 <div class="summary">
 <div class="sumtop"><span>RESUMO DA SIMULAÇÃO</span><span id="rateTag">Taxa total: 9,11%</span></div>
 <div class="breakdown" style="border-top:0;margin-top:8px;padding-top:0"><span>Valor solicitado</span><strong id="requestedValue">R$ 0,00</strong></div>
@@ -463,17 +358,8 @@ body,body *{scrollbar-color:#34495d #0b1826}
 <div class="breakdown"><span>Acréscimo de parcelas</span><strong id="parcelValue">R$ 0,00</strong></div>
 </div>
 </section>
-<div class="request-credit-overlay" id="requestCreditOverlay" role="dialog" aria-modal="true" aria-labelledby="requestCreditTitle">
-<section class="card" id="requestCreditCard">
-<button type="button" class="request-credit-close" id="closeCreditRequest" aria-label="Fechar">×</button>
-<div class="eyebrow" style="margin-bottom:8px">NOVA SOLICITAÇÃO</div><h2 id="requestCreditTitle" style="font-size:22px;margin:0 0 7px">Solicitar crédito</h2><p style="font-size:12px;color:var(--muted);line-height:1.6;margin:0 0 16px">Informe quanto deseja receber, escolha o prazo e cadastre sua chave Pix. O pedido será enviado para análise; o envio não significa aprovação nem transferência automática.</p>
-<div class="request-amount-fields">
-<label class="label" for="amount">VALOR QUE DESEJA RECEBER</label><div class="amountbox"><span class="currency">R$</span><input id="amount" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0,00" value=""></div>
-<div class="hint" id="requestLimitHint">O valor deve respeitar seu limite disponível.</div>
-<label class="label" style="display:block;margin:14px 0 8px">PRAZO DE PAGAMENTO</label>
-<div class="choices"><button type="button" class="choice active" data-n="1"><strong>1x</strong><small>À vista</small></button><button type="button" class="choice" data-n="2"><strong>2x</strong><small>Parcelado</small></button><button type="button" class="choice" data-n="3"><strong>3x</strong><small>Parcelado</small></button></div>
-<div id="dueDates" style="margin-top:14px;background:#0b2033;border:1px solid var(--line);border-radius:15px;padding:13px"><div class="label" style="margin-bottom:6px">PREVISÃO DOS VENCIMENTOS</div><div id="duePreview" style="font-size:12px;line-height:1.8;color:#d6e8df">A primeira parcela vence no mesmo dia do próximo mês. As demais vencem no mesmo dia dos meses seguintes.</div></div>
-</div>
+<section class="card">
+<div class="eyebrow" style="margin-bottom:8px">ETAPA FINAL</div><h2 style="font-size:20px;margin:0 0 7px">Seus dados para análise</h2><p style="font-size:12px;color:var(--muted);line-height:1.6;margin:0 0 16px">Confira os dados de contato e a chave Pix antes de enviar sua solicitação.</p>
 <div class="fields">
 <div class="field"><label class="label" for="fullname">NOME COMPLETO</label><input id="fullname" type="text" autocomplete="name" placeholder="Nome e sobrenome"></div>
 <div class="field"><label class="label" for="cpf">CPF</label><input id="cpf" type="text" inputmode="numeric" autocomplete="off" placeholder="Seu CPF"></div>
@@ -483,28 +369,12 @@ body,body *{scrollbar-color:#34495d #0b1826}
 <button class="cta" id="send">Enviar solicitação para análise&nbsp; →</button>
 <div class="error" id="error" role="alert"></div>
 </section>
-</div>
 
-<div class="pix-modal" id="pixModal" role="dialog" aria-modal="true" aria-labelledby="pixModalTitle">
- <section class="pix-modal-panel">
-  <span class="eyebrow" id="pixModalEyebrow">JAPABANK • PIX</span><h2 id="pixModalTitle">Enviar Pix</h2><p id="pixModalIntro">Preencha os dados para preparar uma operação. O envio real será habilitado após a conexão com um provedor Pix.</p>
-  <div id="pixSendFields">
-   <div class="pix-field"><label for="pixRecipientKey">CHAVE PIX DO DESTINATÁRIO</label><input id="pixRecipientKey" autocomplete="off" placeholder="CPF, CNPJ, e-mail, telefone ou chave aleatória"></div>
-   <div class="pix-field"><label for="pixRecipientName">NOME DO DESTINATÁRIO (OPCIONAL)</label><input id="pixRecipientName" autocomplete="off" placeholder="Nome que aparece na conferência"></div>
-   <div class="pix-field"><label for="pixTransferAmount">VALOR</label><input id="pixTransferAmount" inputmode="decimal" placeholder="R$ 0,00"></div>
-   <div class="pix-field"><label for="pixTransferDescription">DESCRIÇÃO (OPCIONAL)</label><input id="pixTransferDescription" maxlength="80" placeholder="Ex.: pagamento"></div>
-   <button class="cta" id="pixPrepareButton" type="button">Conferir dados</button>
-  </div>
-  <div id="pixReceiveFields" style="display:none"><div class="pix-notice">A chave Pix de recebimento será exibida aqui depois que o JapaBank tiver uma conta de liquidação e uma chave validada no provedor.</div></div>
-  <div id="pixReceiptFields" style="display:none"><div class="pix-empty">Ainda não existem comprovantes Pix oficiais. Esta área será preenchida automaticamente com operações confirmadas pelo provedor.</div></div>
-  <div class="pix-result" id="pixResult" role="status"></div>
-  <button class="secondary" id="pixCloseButton" type="button" style="margin-top:12px">Fechar</button>
- </section>
-</div>
+
 <div id="historyModal" style="display:none;position:fixed;inset:0;background:#000b;z-index:25;padding:20px;align-items:center;justify-content:center">
   <section class="card" style="width:min(100%,430px);margin:0;max-height:85vh;overflow:auto">
-    <div class="eyebrow">JAPABANK • MOVIMENTAÇÕES</div>
-    <h2 style="font-size:23px;margin:8px 0 6px">Extrato financeiro</h2><p style="font-size:12px;line-height:1.5;color:var(--muted);margin:0 0 14px">Acompanhe seus pedidos, valores contratados, vencimentos e situação dos pagamentos.</p>
+    <div class="eyebrow">Área do cliente</div>
+    <h2 style="font-size:22px;margin:8px 0 10px">Minhas solicitações</h2>
     <div id="historyList"></div>
     <button class="secondary" id="closeHistory" type="button">Fechar</button>
   </section>
@@ -525,9 +395,8 @@ body,body *{scrollbar-color:#34495d #0b1826}
   <section class="card" style="width:min(100%,430px);margin:0;max-height:90vh;overflow:auto">
     <div class="eyebrow">Antes de continuar</div>
     <h2 style="font-size:22px;margin:8px 0 10px">Leia e concorde</h2>
-    <p style="font-size:13px;line-height:1.6;color:#d6e8df;margin:0 0 14px">Confira os valores, parcelas e vencimentos antes de continuar. O pedido depende de análise e não garante aprovação ou transferência. Se houver juros diários configurados, o valor da parcela em atraso aumentará a cada dia, por juros simples (sem juros sobre juros), conforme a taxa exibida abaixo. Nada será cobrado além das condições informadas e aceitas.</p>
-    <div id="legalTermsSummary" class="notice-item" style="font-size:12px;line-height:1.7;margin:10px 0"></div>
-    <label class="consent" style="margin:14px 0"><input id="legalConsent" type="checkbox"><span>Li e concordo com o valor total, as parcelas, os vencimentos e com as condições de atraso descritas acima, incluindo a taxa diária informada, quando estiver ativada para este contrato.</span></label>
+    <p style="font-size:13px;line-height:1.6;color:#d6e8df;margin:0 0 14px">Antes de enviar, confira o valor total, o número de parcelas e os vencimentos exibidos. Eventuais encargos por atraso só poderão ser cobrados se estiverem claramente informados na proposta e no contrato, com aceite registrado, respeitando a legislação aplicável. O envio da solicitação não significa aprovação do crédito.</p>
+    <label class="consent" style="margin:14px 0"><input id="legalConsent" type="checkbox"><span>Li e concordo com essa condição.</span></label>
     <div class="error" id="legalError" role="alert"></div>
     <button class="cta" id="agreeContinue" type="button">Concordo e continuar</button>
     <button type="button" id="cancelLegal" style="width:100%;margin-top:10px;padding:12px;border:1px solid var(--line);border-radius:13px;background:transparent;color:white">Voltar</button>
@@ -536,21 +405,9 @@ body,body *{scrollbar-color:#34495d #0b1826}
 </main>
 <div class="foot"><a class="wa" href="https://wa.me/5591984554562?text=preciso%20de%20ajuda%2C%20japa" target="_blank" rel="noopener">Atendimento pelo WhatsApp</a></div>
 </div>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js">
-// Atualiza os encargos exibidos enquanto o cliente mantém o aplicativo aberto.
-setInterval(()=>{if(auth.currentUser && $("clientApp")?.style.display!=="none")renderClientFinance();},60000);
-document.addEventListener("visibilitychange",()=>{if(!document.hidden && auth.currentUser && $("clientApp")?.style.display!=="none")renderClientFinance();});
-</script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js">
-// Atualiza os encargos exibidos enquanto o cliente mantém o aplicativo aberto.
-setInterval(()=>{if(auth.currentUser && $("clientApp")?.style.display!=="none")renderClientFinance();},60000);
-document.addEventListener("visibilitychange",()=>{if(!document.hidden && auth.currentUser && $("clientApp")?.style.display!=="none")renderClientFinance();});
-</script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js">
-// Atualiza os encargos exibidos enquanto o cliente mantém o aplicativo aberto.
-setInterval(()=>{if(auth.currentUser && $("clientApp")?.style.display!=="none")renderClientFinance();},60000);
-document.addEventListener("visibilitychange",()=>{if(!document.hidden && auth.currentUser && $("clientApp")?.style.display!=="none")renderClientFinance();});
-</script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
 <script>
 
 const firebaseConfig = {
@@ -569,16 +426,12 @@ const db = firebase.database();
 let requestCache = [];
 let profileCache = {};
 let requestListenerRef = null;
-let limitIncreaseListenerRef = null;
-let ownerLimitIncreaseListenerRef = null;
-let limitIncreaseCache = [];
-let myLimitIncreaseCache = [];
 let profileListenerRef = null;
 let policyListenerRef = null;
 let trashListenerRef = null;
 let trashCache = [];
 let currentProfile = null;
-let loanPolicyCache = {enabled:false,lateFeePercent:0,dailyLatePercent:0.30,graceDays:0};
+let loanPolicyCache = {enabled:false,lateFeePercent:0,monthlyLatePercent:0,graceDays:0};
 
 const ACCOUNT_KEY = "japabank_demo_account_v1";
 const HISTORY_KEY = "japabank_demo_history_v1";
@@ -595,8 +448,6 @@ function saveAccounts(accounts){ /* Perfis são salvos diretamente no Realtime D
 function getAccount(){return window.currentAccount||null;}
 function stopDataListeners(){
  if(requestListenerRef){requestListenerRef.off();requestListenerRef=null;}
- if(limitIncreaseListenerRef){limitIncreaseListenerRef.off();limitIncreaseListenerRef=null;}
- if(ownerLimitIncreaseListenerRef){ownerLimitIncreaseListenerRef.off();ownerLimitIncreaseListenerRef=null;}
  if(profileListenerRef){profileListenerRef.off();profileListenerRef=null;}
  if(trashListenerRef){trashListenerRef.off();trashListenerRef=null;}
  if(policyListenerRef){policyListenerRef.off();policyListenerRef=null;}
@@ -605,31 +456,28 @@ function startClientListeners(uid){
  stopDataListeners();
  requestListenerRef=db.ref("requests/"+uid);
  requestListenerRef.on("value",snap=>{
-   const data=snap.val()||{};requestCache=Object.entries(data).map(([id,x])=>({...x,id,uid}));
-   renderClientFinance();
+   const data=snap.val()||{};const next=Object.entries(data).map(([id,x])=>({...x,id,uid}));
+   if(window.__jbClientSnapshotReady){next.forEach(item=>{const old=requestCache.find(x=>String(x.id)===String(item.id));if(old&&old.status!==item.status&&item.status==='Aceita')window.jbNotify?.('Crédito aprovado','Sua solicitação foi aceita. Consulte os detalhes no JapaBank.','jb_accept_'+item.id);if(old&&old.status!==item.status&&item.status==='Recusada')window.jbNotify?.('Atualização da solicitação','Sua solicitação de crédito foi atualizada. Abra o JapaBank para consultar.','jb_reject_'+item.id);});}
+   window.__jbClientSnapshotReady=true;requestCache=next;
+   renderClientFinance();window.jbScanDueDates?.();
    if($("historyModal") && $("historyModal").style.display==="flex") $("historyButton").click();
  },err=>console.error("Falha ao carregar solicitações",err));
- profileListenerRef=db.ref("profiles/"+uid);
- profileListenerRef.on("value",snap=>{currentProfile=snap.val()||currentProfile||{};renderCreditLimit();},err=>console.error("Falha ao carregar limite do cliente",err));
- limitIncreaseListenerRef=db.ref("limitIncreaseRequests/"+uid);
- limitIncreaseListenerRef.on("value",snap=>{const data=snap.val()||{};myLimitIncreaseCache=Object.entries(data).map(([id,x])=>({...x,id}));renderMyLimitIncreaseStatus();},err=>console.error("Falha ao carregar pedidos de aumento",err));
 }
 function startOwnerListeners(){
  stopDataListeners();
  requestListenerRef=db.ref("requests");
  requestListenerRef.on("value",snap=>{
-   const data=snap.val()||{};requestCache=[];
+   const data=snap.val()||{};const previous=requestCache.slice();requestCache=[];
    Object.entries(data).forEach(([uid,items])=>Object.entries(items||{}).forEach(([id,x])=>requestCache.push({...x,id,uid})));
-   renderOwnerRequests();
+   if(window.__jbOwnerSnapshotReady){requestCache.forEach(item=>{if(!previous.some(x=>String(x.id)===String(item.id)&&String(x.uid)===String(item.uid)))window.jbNotify?.('Nova solicitação de crédito',`${item.name||'Cliente'} enviou uma solicitação. Consulte o painel administrativo.`,'jb_new_'+item.uid+'_'+item.id);});}
+   window.__jbOwnerSnapshotReady=true;renderOwnerRequests();
  },err=>console.error("Falha ao carregar solicitações",err));
- ownerLimitIncreaseListenerRef=db.ref("limitIncreaseRequests");
- ownerLimitIncreaseListenerRef.on("value",snap=>{const data=snap.val()||{};limitIncreaseCache=[];Object.entries(data).forEach(([uid,items])=>Object.entries(items||{}).forEach(([id,x])=>limitIncreaseCache.push({...x,id,uid})));renderOwnerLimitIncreaseRequests();},err=>console.error("Falha ao carregar pedidos de aumento",err));
  profileListenerRef=db.ref("profiles");
  profileListenerRef.on("value",snap=>{profileCache=snap.val()||{};renderOwnerRequests();},err=>console.error("Falha ao carregar clientes",err));
  trashListenerRef=db.ref("trash");
  trashListenerRef.on("value",snap=>{const data=snap.val()||{};trashCache=[];Object.entries(data).forEach(([uid,items])=>Object.entries(items||{}).forEach(([id,x])=>trashCache.push({...x,id,uid})));renderOwnerTrash();},err=>console.error("Falha ao carregar lixeira",err));
  policyListenerRef=db.ref("publicSettings/loanPolicy");
- policyListenerRef.on("value",snap=>{loanPolicyCache={...loanPolicyCache,...(snap.val()||{})};if(Number(loanPolicyCache.dailyLatePercent)===0.10)loanPolicyCache.dailyLatePercent=0.30;populateCreditPolicy();renderOwnerRequests();},err=>console.error("Falha ao carregar política",err));
+ policyListenerRef.on("value",snap=>{loanPolicyCache={...loanPolicyCache,...(snap.val()||{})};populateCreditPolicy();renderOwnerRequests();},err=>console.error("Falha ao carregar política",err));
 }
 function showFirebaseError(element,message){
  const messages={"auth/invalid-email":"Digite um e-mail válido.","auth/user-not-found":"E-mail ou senha incorretos.","auth/wrong-password":"E-mail ou senha incorretos.","auth/invalid-credential":"E-mail ou senha incorretos.","auth/email-already-in-use":"Este e-mail já está cadastrado.","auth/weak-password":"A senha precisa ter pelo menos 6 caracteres.","auth/network-request-failed":"Falha de conexão. Verifique sua internet e tente novamente.","auth/too-many-requests":"Muitas tentativas. Aguarde um pouco e tente novamente."};
@@ -663,50 +511,42 @@ function showClientGreeting(name){
 }
 function moneyNumber(value){if(typeof value==="number")return value;const clean=String(value||"0").replace(/[^0-9,.-]/g,"").replace(/\./g,"").replace(",",".");const n=Number(clean);return Number.isFinite(n)?n:0;}
 function clientInvoiceData(){
- const invoices=[];requestCache.forEach(req=>{if(req.status!=="Aceita")return;const dates=Array.isArray(req.dueDates)?req.dueDates:[];const pays=Array.isArray(req.installmentPayments)?req.installmentPayments:dates.map(()=>req.paymentStatus==="Pago"?"Pago":"Não pago");const total=moneyNumber(req.total||req.amount);const parts=Array.isArray(req.installmentAmounts)&&req.installmentAmounts.length?req.installmentAmounts:dates.length?Array.from({length:dates.length},()=>Math.round(total*100/dates.length)/100):[total];dates.forEach((iso,i)=>{if(pays[i]==="Pago")return;const date=parseDueDate(iso);if(!date)return;const charge=lateChargeFor(req,Number(parts[i])||0,iso);invoices.push({date,days:daysUntil(date),amount:charge.total,baseAmount:Number(parts[i])||0,fee:charge.fee,interest:charge.interest,daysLate:charge.daysLate,index:i,request:req});});});return invoices.sort((a,b)=>a.date-b.date);
+ const invoices=[];requestCache.forEach(req=>{if(req.status!=="Aceita")return;const dates=Array.isArray(req.dueDates)?req.dueDates:[];const pays=Array.isArray(req.installmentPayments)?req.installmentPayments:dates.map(()=>req.paymentStatus==="Pago"?"Pago":"Não pago");const total=moneyNumber(req.total||req.amount);const parts=Array.isArray(req.installmentAmounts)&&req.installmentAmounts.length?req.installmentAmounts:dates.length?Array.from({length:dates.length},()=>Math.round(total*100/dates.length)/100):[total];dates.forEach((iso,i)=>{if(pays[i]==="Pago")return;const date=parseDueDate(iso);if(!date)return;invoices.push({date,days:daysUntil(date),amount:parts[i]||0,index:i,request:req});});});return invoices.sort((a,b)=>a.date-b.date);
 }
-function getClientTotalLimit(){
- const stored=Number(currentProfile?.creditLimit);
- if(Number.isFinite(stored)&&stored>0)return stored;
+function getClientCreditLimit(){
  const history=requestCache.filter(r=>r.status==="Aceita");
- let completedOnTime=0,hasLate=false;
  const today=new Date();today.setHours(12,0,0,0);
+ let completedOnTime=0,hasLate=false;
  history.forEach(r=>{
   const dates=Array.isArray(r.dueDates)?r.dueDates:[];
   const pays=Array.isArray(r.installmentPayments)?r.installmentPayments:dates.map(()=>r.paymentStatus==="Pago"?"Pago":"Não pago");
   if(r.creditLimitLateReset)hasLate=true;
-  const allPaid=dates.length>0&&dates.every((d,i)=>pays[i]==="Pago");let allOnTime=allPaid;
-  dates.forEach((d,i)=>{const due=parseDueDate(d);if(!due)return;if(pays[i]!=="Pago"&&due<today)hasLate=true;const paidAt=Array.isArray(r.installmentPaidAt)?r.installmentPaidAt[i]:null;if(pays[i]==="Pago"&&paidAt&&new Date(paidAt).setHours(12,0,0,0)>due.setHours(23,59,59,999))allOnTime=false;});
+  let allPaid=dates.length>0&&dates.every((d,i)=>pays[i]==="Pago");
+  let allOnTime=allPaid;
+  dates.forEach((d,i)=>{
+   const due=parseDueDate(d);
+   if(!due)return;
+   if(pays[i]!=="Pago"&&due<today)hasLate=true;
+   const paidAt=Array.isArray(r.installmentPaidAt)?r.installmentPaidAt[i]:null;
+   if(pays[i]==="Pago"&&paidAt&&new Date(paidAt).setHours(12,0,0,0)>due.setHours(23,59,59,999))allOnTime=false;
+  });
   if(allPaid&&allOnTime&&!r.creditLimitLateReset)completedOnTime++;
  });
- return hasLate?50:Math.min(1000,150+completedOnTime*50);
+ return hasLate?70:Math.min(1000,150+completedOnTime*50);
 }
-function getClientCreditUsed(){
- return requestCache.filter(r=>r.status==="Aceita").reduce((sum,r)=>{
-  const principal=moneyNumber(r.amount||r.principal);
-  const dates=Array.isArray(r.dueDates)?r.dueDates:[];
-  const pays=Array.isArray(r.installmentPayments)?r.installmentPayments:dates.map(()=>r.paymentStatus==="Pago"?"Pago":"Não pago");
-  if(!dates.length)return sum+(r.paymentStatus==="Pago"?0:principal);
-  const unpaid=dates.filter((d,i)=>pays[i]!=="Pago").length;
-  return sum+principal*(unpaid/dates.length);
- },0);
-}
-function getClientCreditLimit(){return Math.max(0,getClientTotalLimit()-getClientCreditUsed());}
 function renderCreditLimit(){
- const limit=getClientCreditLimit(),total=getClientTotalLimit(),used=getClientCreditUsed();
+ const limit=getClientCreditLimit();
  const value=$("clientCreditLimit"),hint=$("clientCreditHint"),amount=$("amount");
  if(value)value.textContent=money(limit);
- if(hint)hint.textContent=`Limite total ${money(total)} • utilizado ${money(used)}. O limite é liberado novamente conforme as parcelas são pagas.`;
- const menuLimit=$("profileLimitSummary");if(menuLimit)menuLimit.textContent=`Disponível: ${money(limit)} • Total: ${money(total)}`;
+ if(hint)hint.textContent=limit===70?"Limite reduzido por atraso no pagamento. Regularize e mantenha os próximos vencimentos em dia.":`A cada solicitação aprovada e quitada em dia, seu limite sobe R$ 50 (máximo R$ 1.000).`;
  if(amount){amount.max=String(limit);amount.placeholder=`Até ${limit.toLocaleString("pt-BR",{style:"currency",currency:"BRL"})}`;}
 }
 function renderClientFinance(){
- renderCreditLimit();
  if(!$("clientFinance"))return;const invoices=clientInvoiceData(),outstanding=invoices.reduce((sum,x)=>sum+x.amount,0),overdue=invoices.filter(x=>x.days<0),near=invoices.filter(x=>x.days>=0&&x.days<=7),lateTotal=overdue.reduce((sum,x)=>sum+x.amount,0);
  $("clientDebtTotal").textContent=money(outstanding);$("clientOverdueTotal").textContent=money(lateTotal);$("clientDebtCount").textContent=invoices.length?`${invoices.length} fatura(s) em aberto`:"Nenhuma fatura em aberto";
  const status=$("clientDebtStatus");if(overdue.length){status.textContent=`EM ATRASO • ${overdue.length}`;status.className="finance-status status-late";}else if(near.length){status.textContent=`PERTO DO VENCIMENTO • ${near.length}`;status.className="finance-status status-near";}else{status.textContent=invoices.length?"EM ABERTO":"TUDO EM DIA";status.className="finance-status status-ok";}
  $("clientNextDue").textContent=invoices.length?invoices[0].date.toLocaleDateString("pt-BR"):"—";const list=$("clientInvoiceList");if(!invoices.length){list.innerHTML='<div class="invoice-row"><div><strong>Você está em dia!</strong><small>Quando houver uma fatura, ela aparecerá aqui.</small></div><em>✓</em></div>';renderClientNotifications();return;}
- list.innerHTML=invoices.slice(0,4).map(x=>{const label=x.days<0?`EM ATRASO há ${Math.abs(x.days)} dia(s)`:x.days===0?"VENCE HOJE":x.days<=7?`PERTO • ${x.days} dia(s)`:dueLabel(x.request.dueDates[x.index]);const cls=x.days<0?"late":x.days<=7?"near":"";const extra=x.fee+x.interest;return `<div class="invoice-row ${cls}"><div><strong>${x.index+1}ª parcela • ${x.date.toLocaleDateString("pt-BR")}</strong><small>${escapeOwnerText(x.request.name||"Fatura JapaBank")} · ${label}${extra>0?` · Encargos contratuais: ${money(extra)}`:""}</small></div><em>${money(x.amount)}</em></div>`;}).join("");
+ list.innerHTML=invoices.slice(0,4).map(x=>{const label=x.days<0?`EM ATRASO há ${Math.abs(x.days)} dia(s)`:x.days===0?"VENCE HOJE":x.days<=7?`PERTO • ${x.days} dia(s)`:dueLabel(x.request.dueDates[x.index]);const cls=x.days<0?"late":x.days<=7?"near":"";return `<div class="invoice-row ${cls}"><div><strong>${x.index+1}ª parcela • ${x.date.toLocaleDateString("pt-BR")}</strong><small>${escapeOwnerText(x.request.name||"Fatura JapaBank")} · ${label}</small></div><em>${money(x.amount)}</em></div>`;}).join("");
  const accepted=requestCache.filter(r=>r.status==="Aceita");let contracted=0,paidTotal=0,openCount=0;
  accepted.forEach(r=>{const dates=Array.isArray(r.dueDates)?r.dueDates:[];const parts=Array.isArray(r.installmentAmounts)&&r.installmentAmounts.length?r.installmentAmounts:dates.map(()=>moneyNumber(r.total||r.amount)/(dates.length||1));const pays=Array.isArray(r.installmentPayments)?r.installmentPayments:dates.map(()=>r.paymentStatus==="Pago"?"Pago":"Não pago");contracted+=moneyNumber(r.total||r.amount);dates.forEach((d,i)=>{if(pays[i]==="Pago")paidTotal+=moneyNumber(parts[i]);else openCount++;});});
  if($("clientSpentTotal"))$("clientSpentTotal").textContent=money(contracted);if($("clientPaidTotal"))$("clientPaidTotal").textContent=money(paidTotal);if($("clientOpenCount"))$("clientOpenCount").textContent=String(openCount);if($("clientOpenHint"))$("clientOpenHint").textContent=openCount?`${openCount} parcela(s) pendente(s)`:"Nenhuma pendência";
@@ -722,15 +562,6 @@ function helpWhatsApp(){
 $("helpLogin").addEventListener("click",helpWhatsApp);$("helpRegister").addEventListener("click",helpWhatsApp);
 const profileMenu=$("profileMenu");$("profileMenuToggle").addEventListener("click",()=>{const open=profileMenu.classList.toggle("open");$("profileMenuToggle").setAttribute("aria-expanded",String(open));});
 document.addEventListener("click",e=>{if(!e.target.closest(".profile-area")){profileMenu?.classList.remove("open");$("profileMenuToggle")?.setAttribute("aria-expanded","false");}});
-function closeProfileMenu(){profileMenu?.classList.remove("open");$("profileMenuToggle")?.setAttribute("aria-expanded","false");}
-$("openCreditRequest")?.addEventListener("click",()=>{const overlay=$("requestCreditOverlay");overlay?.classList.add("open");$("requestLimitHint").textContent=`Seu limite disponível é ${money(getClientCreditLimit())}. O valor solicitado não pode ultrapassá-lo.`;setTimeout(()=>$("amount")?.focus(),80);});
-$("closeCreditRequest")?.addEventListener("click",()=>$("requestCreditOverlay")?.classList.remove("open"));
-$("requestCreditOverlay")?.addEventListener("click",e=>{if(e.target.id==="requestCreditOverlay")e.currentTarget.classList.remove("open");});
-
-
-function openLimitReview(){closeProfileMenu();$("limitReviewCard")?.classList.add("is-open");document.body.classList.add("limit-review-visible");}
-$("limitReviewMenuButton")?.addEventListener("click",openLimitReview);
-$("closeLimitReview")?.addEventListener("click",()=>{$("limitReviewCard")?.classList.remove("is-open");document.body.classList.remove("limit-review-visible");});
 $("profileHelp").addEventListener("click",()=>{profileMenu.classList.remove("open");helpWhatsApp();});
 // Tela de redefinição própria: requer que o modelo do e-mail do Firebase use esta página como URL de ação personalizada.
 const actionParams=new URLSearchParams(location.search);const actionMode=actionParams.get("mode"),actionCode=actionParams.get("oobCode");
@@ -762,33 +593,31 @@ $("loginButton").addEventListener("click",async()=>{
    }
    const snap=await db.ref("profiles/"+user.uid).once("value");currentProfile=snap.val()||{name:user.displayName||"Cliente",cpf:"",email:user.email};
    if(user.uid===ADMIN_UID){window.currentAccount={id:user.uid,name:displayNameOnly(currentProfile.name||user.displayName||"Administrador"),email:user.email,uid:user.uid};setScreen("owner");startOwnerListeners();showOwnerGreeting();renderOwnerRequests();}
-   else{window.currentAccount={id:user.uid,uid:user.uid,name:displayNameOnly(currentProfile.name||user.displayName||"Cliente"),email:user.email,cpf:currentProfile.cpf||"",phone:currentProfile.phone||""};$("fullname").value=window.currentAccount.name;$("cpf").value=window.currentAccount.cpf;showClientGreeting(window.currentAccount.name);setScreen("app");startClientListeners(user.uid);}
+   else{window.currentAccount={id:user.uid,uid:user.uid,name:displayNameOnly(currentProfile.name||user.displayName||"Cliente"),email:user.email,cpf:currentProfile.cpf||""};$("fullname").value=window.currentAccount.name;$("cpf").value=window.currentAccount.cpf;showClientGreeting(window.currentAccount.name);setScreen("app");startClientListeners(user.uid);}
  }catch(e){showFirebaseError(err,e);}
 });
 $("registerButton").addEventListener("click",async()=>{
- const err=$("registerError");err.style.display="none";const name=$("registerName").value.trim().replace(/\s+/g," ");const email=$("registerEmail").value.trim();const cpf=$("registerCpf").value.trim();const phone=$("registerPhone").value.trim();const pass=$("registerPassword").value;const pass2=$("registerPassword2").value;
+ const err=$("registerError");err.style.display="none";const name=$("registerName").value.trim().replace(/\s+/g," ");const email=$("registerEmail").value.trim();const cpf=$("registerCpf").value.trim();const pass=$("registerPassword").value;const pass2=$("registerPassword2").value;
  if(name.length<5||name.split(/\s+/).length<2){err.textContent="Informe seu nome completo.";err.style.display="block";return;}
  if(!email){err.textContent="Informe seu e-mail.";err.style.display="block";return;}
  if(!cpf){err.textContent="Informe seu CPF.";err.style.display="block";return;}
- if(phone.replace(/\D/g,"").length<10){err.textContent="Informe um celular com DDD válido.";err.style.display="block";return;}
  if(pass.length<8){err.textContent="A senha deve ter pelo menos 8 caracteres.";err.style.display="block";return;}
  if(pass!==pass2){err.textContent="As senhas não coincidem.";err.style.display="block";return;}
  if(!$("registerConsent").checked){err.textContent="Confirme a autorização para criar o cadastro.";err.style.display="block";return;}
  try{
    const credential=await auth.createUserWithEmailAndPassword(email,pass);const user=credential.user;
-   const profile={name,cpf,email,phone,phoneVerificationStatus:"pending_whatsapp_provider",createdAt:new Date().toISOString()};
+   const profile={name,cpf,email,createdAt:new Date().toISOString()};
    await db.ref("profiles/"+user.uid).set(profile);
    await user.sendEmailVerification();
    try{await fetch('https://us-central1-japabank-ca01c.cloudfunctions.net/sendWelcomeEmail',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({idToken:await user.getIdToken(),name,email})});}catch(mailErr){console.warn('Boas-vindas por e-mail pendentes de configuração do backend.',mailErr);}
    await auth.signOut();
    $("registerPassword").value="";$("registerPassword2").value="";
-   $("verifyScreen").querySelector("p").innerHTML='Enviamos uma mensagem de confirmação para <strong>'+escapeOwnerText(email)+'</strong>. Abra o aplicativo de e-mail que você utiliza e toque no link <strong>Confirmar meu e-mail</strong>. Depois, volte ao JapaBank e entre na sua conta.';
+   $("verifyScreen").querySelector("p").innerHTML='Enviamos uma mensagem de confirmação para <strong>'+escapeOwnerText(email)+'</strong>. Abra o Gmail e toque no link <strong>Confirmar meu e-mail</strong>. Depois, volte ao JapaBank e entre na sua conta.';
    setScreen("verify");
    $("loginEmail").value=email;
  }catch(e){showFirebaseError(err,e);}
 });
 $("logoutButton").addEventListener("click",async()=>{stopDataListeners();window.currentAccount=null;currentProfile=null;await auth.signOut();setScreen("login");$("loginPassword").value="";});
-$("profileStatementButton")?.addEventListener("click",()=>$("historyButton")?.click());
 $("historyButton").addEventListener("click",()=>{
  profileMenu?.classList.remove("open");$("profileMenuToggle")?.setAttribute("aria-expanded","false");
  const items=requestCache.slice().sort((a,b)=>String(a.date||"").localeCompare(String(b.date||"")));
@@ -799,11 +628,21 @@ $("historyButton").addEventListener("click",()=>{
    const payments=Array.isArray(x.installmentPayments)?x.installmentPayments:[];
    const payment=payments.length&&payments.every(v=>v==="Pago")?"Pago":payments.some(v=>v==="Pago")?"Parcialmente pago":(x.paymentStatus||"Não pago");
    const statusColor=status==="Aceita"?"#8ee7a8":status==="Recusada"?"#ff7777":"#ffd27a";
-   return `<article class="statement-item"><div class="statement-top"><div><span class="statement-label">MOVIMENTAÇÃO • ${escapeOwnerText(x.date||"Data não informada")}</span><h3>Solicitação ${items.length-i}</h3></div><span class="statement-status" style="color:${statusColor}">${escapeOwnerText(status)}</span></div><div class="statement-values"><div><small>Valor solicitado</small><strong>${escapeOwnerText(x.amount||"—")}</strong></div><div><small>Parcelamento</small><strong>${Number(x.installments)||1}x</strong></div><div><small>Total previsto</small><strong>${escapeOwnerText(x.total||"—")}</strong></div></div><div class="statement-payment"><span>Pagamento</span><strong style="color:${payment==="Pago"?"#8ee7a8":payment==="Parcialmente pago"?"#ffd27a":"#ffb5b5"}">${escapeOwnerText(payment)}</strong></div><div class="statement-dates"><strong>Vencimentos</strong>${renderDueDates(x.dueDates,payment,x.installmentPayments)}</div>${x.agreement?`<div class="notice-item" style="margin-top:10px"><div><strong>Acordo disponível</strong><br>Valor negociado: ${brl(x.agreement.amount)} • Vencimento: ${escapeOwnerText(x.agreement.dueDate||"A combinar")}<br>Status: ${escapeOwnerText(x.agreement.status||"Aguardando aceite")}${x.agreement.status==="Aguardando aceite"?`<button type="button" class="cta" style="margin-top:8px" data-accept-agreement="${escapeOwnerText(x.id)}">Aceitar acordo</button>`:""}</div></div>`:""}${status==="Aceita"?`<button type="button" class="cta statement-detail-button" data-open-extract="${escapeOwnerText(x.id)}">Abrir extrato completo&nbsp; →</button>`:""}</article>`;
+   return `<div class="history-item"><strong>Solicitação ${items.length-i}</strong><br>Data: ${escapeOwnerText(x.date||"")}<br>Valor solicitado: ${escapeOwnerText(x.amount||"")}<br>Parcelamento: ${Number(x.installments)||1}x<br>Total simulado: ${escapeOwnerText(x.total||"")}<br><span style="color:${statusColor};font-weight:800">Status: ${escapeOwnerText(status)}</span><br><strong>Vencimentos:</strong>${renderDueDates(x.dueDates,payment,x.installmentPayments)}<br><strong>Pagamento:</strong> <span style="color:${payment==="Pago"?"#8ee7a8":payment==="Parcialmente pago"?"#ffd27a":"#ff7777"}">${escapeOwnerText(payment)}</span>${x.agreement?`<div class="notice-item" style="margin-top:10px"><div><strong>Acordo disponível</strong><br>Valor negociado: ${brl(x.agreement.amount)} • Vencimento: ${escapeOwnerText(x.agreement.dueDate||"A combinar")}<br>Status: ${escapeOwnerText(x.agreement.status||"Aguardando aceite")}${x.agreement.status==="Aguardando aceite"?`<button type="button" class="cta" style="margin-top:8px" data-accept-agreement="${escapeOwnerText(x.id)}">Aceitar acordo</button>`:""}</div></div>`:""}${status==="Aceita"?`<button type="button" class="cta" style="margin-top:12px" data-open-extract="${escapeOwnerText(x.id)}">Abrir extrato e pagar em Pix</button>`:""}</div>`;
  }).join("");}
  $("historyModal").style.display="flex";
 });
 $("closeHistory").addEventListener("click",()=>$("historyModal").style.display="none");
+$("openCalculator")?.addEventListener("click",()=>{
+ profileMenu?.classList.remove("open");$("profileMenuToggle")?.setAttribute("aria-expanded","false");
+ $("calculatorSection")?.scrollIntoView({behavior:"smooth",block:"start"});
+ $("amount")?.focus({preventScroll:true});
+});
+$("gmailButton")?.addEventListener("click",()=>{
+ profileMenu?.classList.remove("open");$("profileMenuToggle")?.setAttribute("aria-expanded","false");
+ window.open("https://mail.google.com/","_blank","noopener");
+});
+
 
 const phone = "5591984554562";
 const BASE = 9.11;
@@ -852,7 +691,7 @@ document.querySelectorAll(".choice").forEach(btn=>btn.addEventListener("click",(
 }));
 $("amount").addEventListener("input",calc);
 
-async function sendRequestCore(whatsappWindow=null){
+async function sendRequest(){
  const c=calc(), fullname=$("fullname").value.trim(), cpf=$("cpf").value.trim(), pix=$("pix").value.trim();
  const dates=getDueDates();
  const error=$("error"); error.style.display="none";
@@ -880,40 +719,18 @@ async function sendRequestCore(whatsappWindow=null){
  const user=auth.currentUser;
  if(!user){error.textContent="Sua sessão expirou. Entre novamente na sua conta.";error.style.display="block";return;}
  let terms={...loanPolicyCache};
- try{const policySnap=await db.ref("publicSettings/loanPolicy").once("value");terms={...terms,...(policySnap.val()||{})};if(Number(terms.dailyLatePercent)===0.10)terms.dailyLatePercent=0.30;}catch(e){console.warn("Política de crédito indisponível; solicitação não inclui encargos de atraso.",e);terms={enabled:false,lateFeePercent:0,dailyLatePercent:0.30,graceDays:0};}
+ try{const policySnap=await db.ref("publicSettings/loanPolicy").once("value");terms={...terms,...(policySnap.val()||{})};}catch(e){console.warn("Política de crédito indisponível; solicitação não inclui encargos de atraso.",e);terms={enabled:false,lateFeePercent:0,monthlyLatePercent:0,graceDays:0};}
  const requestRef=db.ref("requests/"+user.uid).push();
- const request={uid:user.uid,email:user.email||"",createdBy:getAccount()?.name||fullname,date:new Date().toLocaleString("pt-BR"),name:fullname,cpf:cpf,pix:pix,amount:money(c.principal),installments,total:money(c.total),installmentAmounts:parts,dueDates:dates.map(d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`),installmentPayments:dates.map(()=>"Não pago"),status:"Pendente",paymentStatus:"Não pago",lateTerms:{enabled:!!terms.enabled,lateFeePercent:Number(terms.lateFeePercent)||0,dailyLatePercent:Number(terms.dailyLatePercent)||0,graceDays:Number(terms.graceDays)||0},consents:{creditTermsAccepted:true,lateTermsAccepted:true,acceptedAt:new Date().toISOString(),termsVersion:"2026-12-21-daily-simple",dailyLatePercent:Number(terms.dailyLatePercent)||0,lateFeePercent:Number(terms.lateFeePercent)||0,graceDays:Number(terms.graceDays)||0}};
- try{await requestRef.set(request);$("requestCreditOverlay")?.classList.remove("open");}catch(e){if(whatsappWindow&&!whatsappWindow.closed)whatsappWindow.close();error.textContent="Não foi possível salvar sua solicitação. Verifique sua conexão e tente novamente.";error.style.display="block";return;}
+ const request={uid:user.uid,email:user.email||"",createdBy:getAccount()?.name||fullname,date:new Date().toLocaleString("pt-BR"),name:fullname,amount:money(c.principal),installments,total:money(c.total),installmentAmounts:parts,dueDates:dates.map(d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`),installmentPayments:dates.map(()=>"Não pago"),status:"Pendente",paymentStatus:"Não pago",lateTerms:{enabled:!!terms.enabled,lateFeePercent:Number(terms.lateFeePercent)||0,monthlyLatePercent:Number(terms.monthlyLatePercent)||0,graceDays:Number(terms.graceDays)||0}};
+ try{await requestRef.set(request);}catch(e){error.textContent="Não foi possível salvar sua solicitação. Verifique sua conexão e tente novamente.";error.style.display="block";return;}
  const url=`https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
- if(whatsappWindow&&!whatsappWindow.closed){whatsappWindow.location.href=url;}else{const fallback=document.createElement("a");fallback.href=url;fallback.target="_blank";fallback.rel="noopener";fallback.click();}
+ const win=window.open(url,"_blank");
+ if(!win) window.location.href=url;
 }
-let creditRequestSubmitting=false;
-async function sendRequest(whatsappWindow=null){
- if(creditRequestSubmitting)return;
- creditRequestSubmitting=true;
- const button=$("agreeContinue");if(button){button.disabled=true;button.textContent="Enviando…";}
- try{await sendRequestCore(whatsappWindow);}
- finally{creditRequestSubmitting=false;if(button){button.disabled=false;button.textContent="Concordo e continuar";}}
-}
-let legalPreparing=false;
-$("send").addEventListener("click",async()=>{
- if(legalPreparing||creditRequestSubmitting)return;
- legalPreparing=true;const sendButton=$("send");sendButton.disabled=true;sendButton.textContent="Preparando…";
+$("send").addEventListener("click",()=>{
  $("legalError").style.display="none";
  $("legalConsent").checked=false;
- const c=calc();
- let terms={...loanPolicyCache};
- try{const snap=await db.ref("publicSettings/loanPolicy").once("value");terms={...terms,...(snap.val()||{})};if(Number(terms.dailyLatePercent)===0.10)terms.dailyLatePercent=0.30;}catch(e){/* Sem política confirmada, não presumir encargos. */}
- const daily=Math.max(0,Number(terms.dailyLatePercent)||0), fee=Math.max(0,Number(terms.lateFeePercent)||0), grace=Math.max(0,Number(terms.graceDays)||0);
- const cents=Math.round(c.total*100), each=Math.floor(cents/installments), rem=cents-each*installments;
- const parts=Array.from({length:installments},(_,i)=>(each+(i===installments-1?rem:0))/100);
- const dailyExample=parts[0]*daily/100;
- const chargeText=terms.enabled
-  ? `Juros simples por atraso: ${daily.toLocaleString("pt-BR",{maximumFractionDigits:3})}% ao dia, calculados sobre o valor original da parcela (aprox. ${brl(dailyExample)} por dia na primeira parcela); multa única: ${fee.toLocaleString("pt-BR")}% ; tolerância: ${grace} dia(s). Sem capitalização.`
-  : `Política ainda desativada: nenhum encargo será cobrado neste contrato. Taxa diária configurada para novas contratações, se ativada após revisão jurídica e aceite específico: ${daily.toLocaleString("pt-BR",{maximumFractionDigits:3})}% ao dia, em juros simples sobre o valor original da parcela (${brl(daily)} por dia para cada R$ 100,00 de parcela).`;
- $("legalTermsSummary").innerHTML=`<strong>Resumo da contratação</strong><br>Valor solicitado: ${brl(c.principal)}<br>Total previsto: ${brl(c.total)}<br>Parcelamento: ${installments}x<br>${parts.map((v,i)=>`${i+1}ª parcela: ${brl(v)} • ${dateBR(getDueDates()[i])}`).join("<br>")}<br><strong>Condições de atraso:</strong><br>${chargeText}<br><small>O exemplo diário é estimado; o cálculo considera os dias efetivos de atraso após a tolerância e não incide sobre juros anteriores.</small>`;
- $("legalModal").style.display="flex";document.body.style.overflow="hidden";
- legalPreparing=false;sendButton.disabled=false;sendButton.textContent="Enviar solicitação para análise →";
+ $("legalModal").style.display="flex";
 });
 $("agreeContinue").addEventListener("click",async()=>{
  if(!$("legalConsent").checked){
@@ -921,11 +738,10 @@ $("agreeContinue").addEventListener("click",async()=>{
    $("legalError").style.display="block";
    return;
  }
- const whatsappWindow=window.open("about:blank","_blank");
- $("legalModal").style.display="none";document.body.style.overflow="";
- await sendRequest(whatsappWindow);
+ $("legalModal").style.display="none";
+ await sendRequest();
 });
-$("cancelLegal").addEventListener("click",()=>{$("legalModal").style.display="none";document.body.style.overflow="";});
+$("cancelLegal").addEventListener("click",()=>{$("legalModal").style.display="none";});
 
 
 function readRequests(){ return requestCache.slice(); }
@@ -959,21 +775,21 @@ function lateChargeFor(request, installmentAmount, dueIso){
  const daysLate=Math.max(0,daysUntil(due)*-1-(Number(terms.graceDays)||0));
  if(daysLate<=0)return {fee:0,interest:0,total:installmentAmount,daysLate:0};
  const fee=installmentAmount*(Math.max(0,Number(terms.lateFeePercent)||0)/100);
- const interest=installmentAmount*(Math.max(0,Number(terms.dailyLatePercent)||0)/100)*daysLate;
+ const interest=installmentAmount*(Math.max(0,Number(terms.monthlyLatePercent)||0)/100)*(daysLate/30);
  return {fee,interest,total:installmentAmount+fee+interest,daysLate};
 }
 function populateCreditPolicy(){
  const p=loanPolicyCache||{}; if(!$('lateFeePercent'))return;
- $('lateFeePercent').value=Number(p.lateFeePercent)||0;$('lateDailyPercent').value=Number(p.dailyLatePercent??0.30);$('lateGraceDays').value=Number(p.graceDays)||0;$('lateChargesEnabled').checked=!!p.enabled;
- $('creditPolicyStatus').textContent=p.enabled?'Política ativa • '+new Date(p.updatedAt||Date.now()).toLocaleString('pt-BR'):'Taxa sugerida de 0,30% ao dia pré-configurada, mas desativada até revisão jurídica e ativação pelo responsável.';
+ $('lateFeePercent').value=Number(p.lateFeePercent)||0;$('lateMonthlyPercent').value=Number(p.monthlyLatePercent)||0;$('lateGraceDays').value=Number(p.graceDays)||0;$('lateChargesEnabled').checked=!!p.enabled;
+ $('creditPolicyStatus').textContent=p.updatedAt?'Política salva • '+new Date(p.updatedAt).toLocaleString('pt-BR'):'Encargos desativados até configuração e validação.';
 }
 $('saveCreditPolicy')?.addEventListener('click',async()=>{
  if(auth.currentUser?.uid!==ADMIN_UID){alert('Somente o administrador pode alterar esta política.');return;}
- const fee=Number($('lateFeePercent').value),daily=Number($('lateDailyPercent').value),grace=Number($('lateGraceDays').value);
- if(![fee,daily,grace].every(Number.isFinite)||fee<0||daily<0||daily>1||grace<0||grace>30){alert('Confira os percentuais e os dias informados.');return;}
- if($('lateChargesEnabled').checked && !confirm('ATENÇÃO: confirme somente se a taxa de 0,30% ao dia (ou a taxa informada) foi revisada juridicamente para esta operação, será divulgada antes da contratação e terá aceite específico do cliente. Ativar agora?'))return;
- const p={enabled:$('lateChargesEnabled').checked,lateFeePercent:fee,dailyLatePercent:daily,graceDays:Math.floor(grace),updatedAt:new Date().toISOString(),updatedBy:ADMIN_UID,calculation:'simple_daily_non_compound'};
- try{await db.ref('publicSettings/loanPolicy').set(p);loanPolicyCache=p;$('creditPolicyStatus').textContent=p.enabled?'Política ativa para novos contratos.':'Taxa salva, mas encargos continuam desativados.';alert(p.enabled?'Política ativada para novas solicitações. Contratos antigos não foram alterados.':'Taxa diária de 0,30% salva como configuração, mas permanece desativada.');}
+ const fee=Number($('lateFeePercent').value),monthly=Number($('lateMonthlyPercent').value),grace=Number($('lateGraceDays').value);
+ if(![fee,monthly,grace].every(Number.isFinite)||fee<0||monthly<0||grace<0||grace>30){alert('Confira os percentuais e os dias informados.');return;}
+ if($('lateChargesEnabled').checked && !confirm('Confirma que estes encargos foram revisados juridicamente e serão informados ao cliente antes da contratação?'))return;
+ const p={enabled:$('lateChargesEnabled').checked,lateFeePercent:fee,monthlyLatePercent:monthly,graceDays:Math.floor(grace),updatedAt:new Date().toISOString(),updatedBy:ADMIN_UID,calculation:'simple_non_compound'};
+ try{await db.ref('publicSettings/loanPolicy').set(p);loanPolicyCache=p;$('creditPolicyStatus').textContent='Política salva. Aplica-se somente a novas solicitações.';alert('Política salva. Solicitações antigas não foram alteradas.');}
  catch(e){alert('Não foi possível salvar. Confira as regras do Firebase: '+e.message);}
 });
 window.sendJapaEmail=async function(to,subject,message){const user=auth.currentUser;if(!user)throw new Error('Sessão expirada');const idToken=await user.getIdToken();const response=await fetch('https://us-central1-japabank-ca01c.cloudfunctions.net/sendJapaEmail',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({idToken,to,subject,message,type:'admin'})});if(!response.ok)throw new Error('O serviço de e-mail não está configurado ou recusou o envio.');return response.json();};
@@ -989,29 +805,6 @@ async function createPaymentAgreement(id){
  }catch(e){alert('Não foi possível criar o acordo: '+e.message);}
 }
 $('historyList')?.addEventListener('click',async e=>{const b=e.target.closest('[data-accept-agreement]');if(!b)return;const item=requestCache.find(x=>String(x.id)===String(b.dataset.acceptAgreement));if(!item?.agreement||item.agreement.status!=='Aguardando aceite')return;if(!confirm(`Aceitar acordo de ${brl(item.agreement.amount)} com vencimento em ${item.agreement.dueDate}?`))return;try{await db.ref(`requests/${auth.currentUser.uid}/${item.id}/agreement`).update({status:'Aceito pelo cliente',acceptedAt:new Date().toISOString()});alert('Aceite registrado. Aguarde a confirmação do administrador.');}catch(err){alert('Não foi possível registrar o aceite: '+err.message);}});
-function renderMyLimitIncreaseStatus(){
- const root=$("myLimitIncreaseStatus");if(!root)return;
- const latest=myLimitIncreaseCache.slice().sort((a,b)=>String(b.createdAt||"").localeCompare(String(a.createdAt||""))).slice(0,2);
- root.innerHTML=latest.length?latest.map(x=>`<div class="increase-request"><strong>Seu pedido</strong><br><span class="status">${escapeOwnerText(x.status||"Aguardando análise")}</span><br><small>${escapeOwnerText(x.date||"")}</small>${x.ownerReply?`<p style="margin:8px 0 0;color:#b9d5ca">Resposta: ${escapeOwnerText(x.ownerReply)}</p>`:""}</div>`).join(""):"";
-}
-let limitIncreaseSubmitting=false;
-async function submitLimitIncrease(){
- const reason=$("limitIncreaseReason"),err=$("limitIncreaseError"),btn=$("sendLimitIncrease");if(limitIncreaseSubmitting)return;err.style.display="none";
- const message=reason.value.trim();if(message.length<20){err.textContent="Explique um pouco melhor o motivo (mínimo de 20 caracteres).";err.style.display="block";reason.focus();return;}
- const user=auth.currentUser;if(!user){err.textContent="Sua sessão expirou. Entre novamente.";err.style.display="block";return;}
- limitIncreaseSubmitting=true;btn.disabled=true;btn.textContent="Enviando pedido…";
- try{const existing=myLimitIncreaseCache.some(x=>["Aguardando análise","Aprovado para revisão"].includes(x.status));if(existing)throw new Error("Você já tem um pedido em análise. Aguarde a resposta antes de enviar outro.");const ref=db.ref("limitIncreaseRequests/"+user.uid).push();await ref.set({uid:user.uid,email:user.email||"",name:getAccount()?.name||currentProfile?.name||"Cliente",currentLimit:getClientCreditLimit(),currentTotalLimit:getClientTotalLimit(),reason:message,status:"Aguardando análise",date:new Date().toLocaleString("pt-BR"),createdAt:new Date().toISOString()});reason.value="";err.style.display="none";$("limitReviewCard")?.classList.remove("is-open");document.body.classList.remove("limit-review-visible");alert("Pedido enviado! Sua justificativa já está disponível no painel do responsável.");}
- catch(e){console.error("Falha ao enviar pedido de aumento",e);err.textContent=(e.code==="PERMISSION_DENIED"||String(e.message||"").includes("PERMISSION_DENIED"))?"O Firebase bloqueou o envio deste pedido (PERMISSION_DENIED). É necessário liberar a gravação do próprio usuário em limitIncreaseRequests/{uid} nas regras do Realtime Database e manter a leitura/gestão administrativa restrita ao responsável.":(e.message||"Não foi possível enviar. Verifique sua conexão e tente novamente.");err.style.display="block";}
- finally{limitIncreaseSubmitting=false;btn.disabled=false;btn.textContent="Enviar pedido de aumento →";}
-}
-$("sendLimitIncrease")?.addEventListener("click",submitLimitIncrease);
-function renderOwnerLimitIncreaseRequests(){
- const root=$("ownerLimitIncreaseRequests");if(!root)return;
- if(!limitIncreaseCache.length){root.innerHTML='<div class="history-empty">Nenhum pedido de aumento de limite recebido.</div>';return;}
- root.innerHTML=limitIncreaseCache.slice().sort((a,b)=>String(b.createdAt||"").localeCompare(String(a.createdAt||""))).map(x=>`<article class="increase-request"><h3>${escapeOwnerText(x.name||"Cliente")}</h3><div>E-mail: ${escapeOwnerText(x.email||"Não informado")}<br>Limite atual no envio: <strong>${money(Number(x.currentLimit)||0)}</strong><br>Data: ${escapeOwnerText(x.date||"")}</div><p style="white-space:pre-wrap;color:#d7e6f0;margin:12px 0">${escapeOwnerText(x.reason||"")}</p><span class="status">${escapeOwnerText(x.status||"Aguardando análise")}</span>${x.ownerReply?`<p style="color:#b9d5ca">Resposta registrada: ${escapeOwnerText(x.ownerReply)}</p>`:""}<div class="navbar" style="margin-top:10px"><button type="button" data-limit-increase-action="approve" data-uid="${escapeOwnerText(x.uid)}" data-id="${escapeOwnerText(x.id)}">Aprovar revisão</button><button type="button" data-limit-increase-action="reject" data-uid="${escapeOwnerText(x.uid)}" data-id="${escapeOwnerText(x.id)}">Recusar pedido</button></div></article>`).join("");
-}
-$("ownerLimitIncreaseRequests")?.addEventListener("click",async e=>{const b=e.target.closest("[data-limit-increase-action]");if(!b)return;const item=limitIncreaseCache.find(x=>x.uid===b.dataset.uid&&x.id===b.dataset.id);if(!item)return;const approve=b.dataset.limitIncreaseAction==="approve";const reply=prompt("Escreva uma resposta para o cliente (opcional):",item.ownerReply||"");if(reply===null)return;try{if(approve){const profileSnap=await db.ref("profiles/"+item.uid).once("value");const profile=profileSnap.val()||{};const oldLimit=Number(profile.creditLimit)||Number(item.currentTotalLimit)||Number(item.currentLimit)||150;const suggested=Math.min(10000,oldLimit+50);const raw=prompt("Informe o NOVO limite total aprovado em reais:",String(suggested));if(raw===null)return;const newLimit=Number(String(raw).replace(",","."));if(!Number.isFinite(newLimit)||newLimit<=oldLimit){alert("Informe um limite maior que o atual.");return;}await db.ref("profiles/"+item.uid).update({creditLimit:newLimit,creditLimitUpdatedAt:new Date().toISOString(),creditLimitUpdatedBy:ADMIN_UID});}const status=approve?"Aprovado":"Recusado";await db.ref(`limitIncreaseRequests/${item.uid}/${item.id}`).update({status,ownerReply:reply.trim(),reviewedAt:new Date().toISOString(),...(approve?{approvedLimit:true}:{})});}catch(err){alert("Não foi possível atualizar o pedido: "+(err.message||"erro de conexão"));}});
-
 function renderOwnerRequests(){
  showOwnerGreeting();
  const items=readRequests();
@@ -1033,8 +826,6 @@ function renderOwnerRequests(){
      Valor solicitado: ${escapeOwnerText(x.amount||"")}<br>
      Parcelamento: ${Number(x.installments)||1}x<br>
      Total simulado: ${escapeOwnerText(x.total||"")}<br>
-     CPF/identificador: ${escapeOwnerText(x.cpf||"Não informado")}<br>
-     Chave Pix para recebimento: ${escapeOwnerText(x.pix||"Não informada")}<br>
      Solicitação: <strong>${escapeOwnerText(x.status||"Pendente")}</strong><br>
      Pagamento: <strong>${escapeOwnerText(x.paymentStatus||"Não pago")}</strong><br>
      <strong>Vencimentos e pagamentos por mês:</strong>${renderDueDates(x.dueDates,x.paymentStatus||"Não pago",x.installmentPayments)}
@@ -1091,61 +882,8 @@ function renderOwnerAnalytics(){
 }
 function csvDownload(filename,rows){const csv='\ufeff'+rows.map(row=>row.map(v=>{let value=String(v??'');if(/^[=+@\-]/.test(value))value="'"+value;return '"'+value.replace(/"/g,'""')+'"';}).join(';')).join('\r\n');const blob=new Blob([csv],{type:'text/csv;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(url),1200);}
 function exportOwnerReport(){const rows=[['Cliente','E-mail/UID','Data','Valor solicitado','Total aprovado','Parcelas','Status','Pagamento','Vencimentos','Parcelas pagas']];readRequests().forEach(r=>{const ps=Array.isArray(r.installmentPayments)?r.installmentPayments:[];rows.push([r.name||'',r.email||r.uid||'',r.date||'',r.amount||'',r.total||'',r.installments||'',r.status||'Pendente',r.paymentStatus||'Não pago',(r.dueDates||[]).join(', '),ps.join(', ')]);});csvDownload('JapaBank-relatorio-financeiro.csv',rows);}
-function exportClientReport(){
- const rows=requestCache.slice().sort((a,b)=>String(b.createdAt||b.date||'').localeCompare(String(a.createdAt||a.date||'')));
- const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
- const accepted=rows.filter(r=>r.status==='Aceita');let contracted=0,paid=0,open=0,charges=0;
- const cards=rows.length?rows.map((r,i)=>{
-  const ds=Array.isArray(r.dueDates)?r.dueDates:[],amts=Array.isArray(r.installmentAmounts)?r.installmentAmounts:[],ps=Array.isArray(r.installmentPayments)?r.installmentPayments:ds.map(()=>r.paymentStatus==='Pago'?'Pago':'Não pago');
-  const baseTotal=moneyNumber(r.total||r.amount);if(r.status==='Aceita')contracted+=baseTotal;
-  const dates=ds.map((d,j)=>{
-   const base=moneyNumber(amts[j]??(baseTotal/(ds.length||1)));const date=parseDueDate(d);const status=ps[j]||'Não pago';
-   const fee=status==='Pago'?{fee:0,interest:0,total:base,daysLate:0}:lateChargeFor(r,base,d);
-   if(r.status==='Aceita'){if(status==='Pago')paid+=base;else{open+=fee.total;charges+=fee.fee+fee.interest;}}
-   const daily=base*(Math.max(0,Number(r.lateTerms?.dailyLatePercent)||0)/100);
-   return `<tr><td>${j+1}ª parcela</td><td>${date?date.toLocaleDateString('pt-BR'):esc(d)}</td><td>${brl(base)}</td><td>${fee.daysLate?fee.daysLate+' dia(s)':'—'}</td><td>${fee.fee+fee.interest>0?brl(fee.fee+fee.interest):'—'}${fee.daysLate&&r.lateTerms?.enabled?`<small> • ${brl(daily)}/dia</small>`:''}</td><td>${status==='Pago'?'—':brl(fee.total)}</td><td class="${status==='Pago'?'paid':'open'}">${esc(status)}</td></tr>`;
-  }).join('');
-  return `<section class="loan"><div class="loanhead"><div><small>REGISTRO ${String(i+1).padStart(2,'0')}</small><h2>Movimentação de crédito</h2></div><span class="status">${esc(r.status||'Pendente')}</span></div><div class="grid"><div><small>Valor solicitado</small><strong>${esc(r.amount||'—')}</strong></div><div><small>Total contratado</small><strong>${esc(r.total||'—')}</strong></div><div><small>Parcelamento</small><strong>${Number(r.installments)||1}x</strong></div><div><small>Situação</small><strong>${esc(r.paymentStatus||'Não pago')}</strong></div></div><p class="date">Solicitado em: ${esc(r.date||'Data não informada')} • Chave/identificação: ${esc(r.id||'—')}</p>${dates?`<h3>Parcelas, vencimentos e encargos</h3><table><thead><tr><th>Parcela</th><th>Vencimento</th><th>Valor base</th><th>Atraso</th><th>Encargos</th><th>Saldo atual</th><th>Pagamento</th></tr></thead><tbody>${dates}</tbody></table>`:'<p class="date">Sem parcelas cadastradas.</p>'}</section>`;
- }).join(''):'<p class="empty">Ainda não existem movimentações para exibir.</p>';
- const customer= currentProfile?.name||getAccount()?.name||auth.currentUser?.displayName||'Cliente';
- const html=`<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Extrato JapaBank</title><style>*{box-sizing:border-box}body{margin:0;background:#edf2f5;color:#172536;font:14px Arial,sans-serif;padding:28px}.page{max-width:900px;margin:auto}.brand{background:linear-gradient(120deg,#0c1b2a,#123c3b);color:#fff;border-radius:18px;padding:25px 28px}.brand b{font-size:25px;letter-spacing:1px}.brand b span{color:#68dfb6}.brand p{color:#c4d3df;margin:7px 0 0}.title{margin:24px 0 14px}.title h1{font-size:27px;margin:0 0 5px}.title p,.date{color:#68798a;font-size:12px}.identity,.stat,.loan{background:#fff;border:1px solid #dce4ea;border-radius:15px;padding:16px}.identity{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.identity strong{display:block;margin-top:5px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}.stat small,.grid small,.loanhead small{display:block;color:#728294;font-size:10px;text-transform:uppercase;letter-spacing:.7px}.stat strong{display:block;font-size:19px;margin-top:6px}.loan{margin:14px 0;break-inside:avoid}.loanhead{display:flex;justify-content:space-between;align-items:center}.loanhead h2{font-size:17px;margin:5px 0}.status{background:#e8f5ef;color:#137653;border-radius:99px;padding:7px 11px;font-size:11px;font-weight:bold}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:15px 0}.grid>div{background:#f4f7f9;border-radius:10px;padding:10px}.grid strong{display:block;margin-top:6px;font-size:13px}h3{font-size:13px;margin:16px 0 8px}table{width:100%;border-collapse:collapse;font-size:11px}th,td{text-align:left;padding:9px 6px;border-bottom:1px solid #e6ebef}th{color:#718092;font-size:9px;text-transform:uppercase}.paid{color:#16845f;font-weight:bold}.open{color:#9b6b1b}.empty{background:#fff;padding:25px;border-radius:12px;text-align:center}.foot{margin-top:24px;padding:14px 0;border-top:1px solid #d8e0e6;color:#718092;font-size:10px;line-height:1.6}@media(max-width:650px){body{padding:12px}.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,1fr)}.brand{padding:20px}.loan{padding:12px}table{font-size:9px}th,td{padding:6px 3px}}@media print{body{background:#fff;padding:0}.page{max-width:none}.loan,.stat,.identity{break-inside:avoid}.no-print{display:none!important}}</style></head><body><main class="page"><header class="brand"><b>JAPA<span>BANK</span></b><p>Extrato financeiro • Documento de acompanhamento</p></header><div class="title"><h1>Extrato e movimentações</h1><p>Emitido em ${new Date().toLocaleString('pt-BR')} • Valores em reais (BRL).</p></div><section class="identity"><div><small>TITULAR</small><strong>${esc(customer)}</strong></div><div><small>IDENTIFICAÇÃO DA CONTA</small><strong>${esc(auth.currentUser?.email||'Não informado')}</strong></div></section><div class="stats"><div class="stat"><small>Total contratado</small><strong>${brl(contracted)}</strong></div><div class="stat"><small>Pagamentos registrados</small><strong>${brl(paid)}</strong></div><div class="stat"><small>Saldo em aberto atualizado</small><strong>${brl(open)}</strong></div><div class="stat"><small>Encargos calculados</small><strong>${brl(charges)}</strong></div></div>${cards}<footer class="foot">Documento informativo gerado a partir dos registros disponíveis no JapaBank no momento da emissão. Encargos só são exibidos quando previstos nas condições aceitas e habilitados para o contrato. Pagamentos registrados no aplicativo não constituem, por si só, confirmação bancária.<br><button class="no-print" onclick="window.print()" style="margin-top:12px;padding:12px 18px;background:#0c8065;color:white;border:0;border-radius:9px;font-weight:bold">Salvar / baixar como PDF</button></footer></main><script>window.addEventListener('load',()=>setTimeout(()=>window.print(),350));<\/script>
-<script>
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./service-worker.js").catch(err => console.error("Falha ao registrar o app:", err));
-  });
-}
-</script>
-
-</body></html>`;
- const w=window.open('','_blank');
- if(w){w.document.open();w.document.write(html);w.document.close();}
- else{const blob=new Blob([html],{type:'text/html;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='Extrato-JapaBank.html';a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);}
-}
-
-function renderClientNotifications(){
- const root=$("clientNoticeList");if(!root)return;const notes=[];
- requestCache.forEach(r=>{
-  if(r.status==="Pendente")notes.push({type:'warn',text:`Sua solicitação de ${brl(r.amount||r.total)} está aguardando análise.`});
-  if(r.status==="Recusada")notes.push({type:'danger',text:'Uma solicitação foi recusada. Entre em contato se precisar de ajuda.'});
-  if(r.status!=="Aceita")return;
-  const dates=Array.isArray(r.dueDates)?r.dueDates:[],ps=Array.isArray(r.installmentPayments)?r.installmentPayments:dates.map(()=>r.paymentStatus==="Pago"?"Pago":"Não pago");
-  dates.forEach((d,i)=>{
-   if(ps[i]==="Pago")return;const date=parseDueDate(d);if(!date)return;const days=daysUntil(date);const base=Number((r.installmentAmounts||[])[i]||0);const charge=lateChargeFor(r,base,d);
-   if(days<0){
-    const daily=base*(Math.max(0,Number(r.lateTerms?.dailyLatePercent)||0)/100);
-    const detail=r.lateTerms?.enabled?` Acréscimo diário previsto: ${brl(daily)} por dia; encargos acumulados até hoje: ${brl(charge.fee+charge.interest)}. Total atualizado desta parcela: ${brl(charge.total)}.`:' Os encargos de atraso não estão ativos neste contrato; consulte as condições aceitas.';
-    notes.push({type:'danger',text:`Parcela ${i+1} vencida há ${Math.abs(days)} dia(s). Regularize o pagamento.${detail}`});
-   }else if(days<=7)notes.push({type:'warn',text:days===0?`A parcela ${i+1} vence hoje.`:`A parcela ${i+1} vence em ${days} dia(s).`});
-   if(days>=1&&days<=3&&!r.agreement&&!r.agreementRequest){
-    const dueAmount=Number((r.installmentAmounts||[])[i]||0);const proposal=Number((dueAmount*1.01).toFixed(2));
-    notes.push({type:'warn',text:`Antes do vencimento, você pode pedir um acordo para dividir esta parcela em mais vezes. Simulação com acréscimo único de 1%: ${brl(proposal)}. O acordo depende de análise e aceite, sem alterar a dívida atual antes da confirmação.`,agreementId:r.id,agreementAmount:proposal,installment:i+1});
-   }
-  });
- });
- if(!notes.length){root.innerHTML='<div class="notice-item"><span class="notice-dot"></span><div>Você não tem novos avisos. Avisaremos aqui quando houver atualizações.</div></div>';return;}
- root.innerHTML=notes.slice(0,8).map(n=>`<div class="notice-item"><span class="notice-dot ${n.type}"></span><div>${escapeOwnerText(n.text)}${n.agreementId?`<button type="button" data-agreement-id="${escapeOwnerText(n.agreementId)}" data-agreement-amount="${n.agreementAmount}" data-agreement-installment="${n.installment}">Solicitar acordo</button>`:""}</div></div>`).join("");
-}
+function exportClientReport(){const rows=[['Data','Valor solicitado','Total','Parcelas','Status','Pagamento','Vencimentos','Parcelas pagas']];requestCache.forEach(r=>rows.push([r.date||'',r.amount||'',r.total||'',r.installments||'',r.status||'Pendente',r.paymentStatus||'Não pago',(r.dueDates||[]).join(', '),(r.installmentPayments||[]).join(', ')]));csvDownload('meu-relatorio-JapaBank.csv',rows);}
+function renderClientNotifications(){const root=$("clientNoticeList");if(!root)return;const notes=[];requestCache.forEach(r=>{if(r.status==="Pendente")notes.push({type:'warn',text:`Sua solicitação de ${brl(r.amount||r.total)} está aguardando análise.`});if(r.status==="Recusada")notes.push({type:'danger',text:'Uma solicitação foi recusada. Entre em contato se precisar de ajuda.'});if(r.status==="Aceita"){const dates=Array.isArray(r.dueDates)?r.dueDates:[],ps=Array.isArray(r.installmentPayments)?r.installmentPayments:dates.map(()=>r.paymentStatus==="Pago"?"Pago":"Não pago");dates.forEach((d,i)=>{if(ps[i]==="Pago")return;const date=parseDueDate(d);if(!date)return;const days=daysUntil(date);if(days<0)notes.push({type:'danger',text:`Parcela ${i+1} está em atraso há ${Math.abs(days)} dia(s).`});else if(days<=7)notes.push({type:'warn',text:days===0?`Parcela ${i+1} vence hoje.`:`Parcela ${i+1} vence em ${days} dia(s).`});});}});if(!notes.length){root.innerHTML='<div class="notice-item"><span class="notice-dot"></span><div>Você não tem novos avisos. Avisaremos aqui quando houver atualizações.</div></div>';return;}root.innerHTML=notes.slice(0,6).map(n=>`<div class="notice-item"><span class="notice-dot ${n.type}"></span><div>${escapeOwnerText(n.text)}</div></div>`).join('');}
 function openClientSettings(){const user=auth.currentUser;$("settingsAccountName").textContent=displayNameOnly(currentProfile?.name||user?.displayName||'Minha conta');$("settingsAccountEmail").textContent=user?.email||'';$("hideMoneyToggle").checked=localStorage.getItem('japabank_hide_money')==='1';document.body.classList.toggle('hide-money',$("hideMoneyToggle").checked);$("clientSettingsModal").style.display='flex';}
 function printOwnerSummary(){const t=acceptedPaymentTotals(readRequests());const w=window.open('','_blank');if(!w){alert('Permita janelas pop-up para imprimir o relatório.');return;}w.document.write(`<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Relatório JapaBank</title><style>body{font:15px Arial;padding:35px;color:#172536}h1{color:#123d36}.row{padding:12px;border-bottom:1px solid #ddd}</style><h1>JapaBank • Resumo financeiro</h1><p>Gerado em ${new Date().toLocaleString('pt-BR')}</p><div class="row">Total contratado: <b>${brl(t.contracted)}</b></div><div class="row">Total registrado como pago: <b>${brl(t.paid)}</b></div><div class="row">Em aberto: <b>${brl(t.open)}</b></div><div class="row">Em atraso: <b>${brl(t.overdue)}</b></div><p>Os pagamentos são registrados manualmente pelo administrador e não representam conciliação bancária automática.</p></html>`);w.document.close();w.print();}
 
@@ -1214,8 +952,8 @@ function openAcceptedExtract(id){
  $("acceptedDetailContent").innerHTML=`
   <div class="summary" style="margin:14px 0"><div class="sumtop"><span>VALOR TOTAL APROVADO</span><span>JapaBank</span></div><div class="total">${brl(item.total||item.amount)}</div><div class="sumsub">Solicitação aprovada em ${escapeOwnerText(item.date||"")}</div></div>
   <div class="history-item"><strong>Cliente:</strong> ${escapeOwnerText(item.name||"Cliente")}<br><strong>Valor solicitado:</strong> ${escapeOwnerText(item.amount||"")}<br><strong>Parcelamento:</strong> ${Number(item.installments)||1}x<br><strong>Status:</strong> Crédito aceito</div>
-  <h3 style="margin:18px 0 8px">Parcelas e vencimentos</h3>${item.lateTerms?.enabled?`<p style="font-size:11px;color:var(--muted)">Encargos simples conforme condições registradas na solicitação: multa única de ${Number(item.lateTerms.lateFeePercent)||0}% e juros simples de ${Number(item.lateTerms.dailyLatePercent??((Number(item.lateTerms.monthlyLatePercent)||0)/30))||0}% ao dia, sem capitalização, após ${Number(item.lateTerms.graceDays)||0} dia(s) de tolerância.</p>`:`<p style="font-size:11px;color:var(--muted)">Esta contratação não possui encargos por atraso configurados.</p>`}${rows||'<p>Não há vencimentos cadastrados nesta solicitação.</p>'}
-  <div class="card" style="margin:16px 0 0;padding:16px;background:#0d2a27;border-color:#3a8d75"><div class="eyebrow">PAGAMENTO VIA PIX</div><h3 style="margin:6px 0">Pague sua fatura</h3><p style="font-size:12px;color:var(--muted);line-height:1.5">Copie o código Pix abaixo para pagar no aplicativo do seu banco. Confira o favorecido e o valor antes de confirmar.</p><textarea id="japabankPixCode" readonly style="width:100%;min-height:92px;border-radius:12px;padding:11px;background:#071b22;color:#eafff7;border:1px solid #3d7568;resize:vertical">${JAPABANK_PIX}</textarea><button type="button" class="cta" id="copyJapaPix" style="margin-top:10px">Copiar código Pix</button><button type="button" class="secondary" id="sendPixReceipt" style="margin-top:9px">Enviar comprovante pelo WhatsApp</button><p style="font-size:11px;color:#b6d6ca;margin:10px 0 0">Após pagar, abra o WhatsApp e anexe manualmente o comprovante para o mini banqueiro: (91) 98455-4562.</p></div>`;
+  <h3 style="margin:18px 0 8px">Parcelas e vencimentos</h3>${item.lateTerms?.enabled?`<p style="font-size:11px;color:var(--muted)">Encargos simples conforme condições registradas na solicitação: multa única de ${Number(item.lateTerms.lateFeePercent)||0}% e juros de mora de ${Number(item.lateTerms.monthlyLatePercent)||0}% ao mês, sem capitalização, após ${Number(item.lateTerms.graceDays)||0} dia(s) de tolerância. Confira o contrato e a legislação aplicável.</p>`:''}${rows||'<p>Não há vencimentos cadastrados nesta solicitação.</p>'}
+  <div class="card" style="margin:16px 0 0;padding:16px;background:#0d2a27;border-color:#3a8d75"><div class="eyebrow">PAGAMENTO VIA PIX</div><h3 style="margin:6px 0">Pague sua fatura</h3><p style="font-size:12px;color:var(--muted);line-height:1.5">Copie o código Pix abaixo para pagar no aplicativo do seu banco. Confira o favorecido e o valor antes de confirmar.</p><textarea id="japabankPixCode" readonly style="width:100%;min-height:92px;border-radius:12px;padding:11px;background:#071b22;color:#eafff7;border:1px solid #3d7568;resize:vertical">${JAPABANK_PIX}</textarea><button type="button" class="cta" id="copyJapaPix" style="margin-top:10px">Copiar código Pix</button><button type="button" class="secondary" id="sendPixReceipt" style="margin-top:9px">Enviar comprovante pelo WhatsApp</button><button type="button" class="secondary extract-download" id="downloadAcceptedExtract">↓ Baixar extrato completo</button><button type="button" class="secondary" id="printAcceptedReceipt" style="margin-top:9px">Imprimir / salvar em PDF</button><p style="font-size:11px;color:#b6d6ca;margin:10px 0 0">Após pagar, abra o WhatsApp e anexe manualmente o comprovante para o mini banqueiro: (91) 98455-4562.</p></div>`;
  $("acceptedDetailModal").style.display="flex";
  $("copyJapaPix").addEventListener("click",async()=>{
   try{await navigator.clipboard.writeText(JAPABANK_PIX);$("copyJapaPix").textContent="Código Pix copiado ✓";}
@@ -1225,7 +963,14 @@ function openAcceptedExtract(id){
   const msg=`Olá, mini banqueiro! Estou enviando o comprovante do pagamento Pix da solicitação aprovada de ${item.name||"cliente"}. Valor total informado: ${brl(item.total||item.amount)}. Vou anexar o comprovante nesta conversa.`;
   window.open(`https://wa.me/${RECEIPT_WHATSAPP}?text=${encodeURIComponent(msg)}`,"_blank","noopener");
  });
+ $("printAcceptedReceipt").addEventListener("click",()=>{const w=window.open('','_blank');if(!w){alert('Permita janelas pop-up para imprimir o recibo.');return;}w.document.write(`<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Extrato JapaBank</title><style>body{font:14px Arial;padding:30px;color:#152538;max-width:680px;margin:auto}h1{color:#12604b}.line{padding:10px 0;border-bottom:1px solid #ddd}.note{font-size:11px;color:#555;margin-top:22px}</style><h1>JapaBank • Extrato de crédito</h1><p>Emitido em ${new Date().toLocaleString('pt-BR')}</p><div class="line">Titular: <b>${escapeOwnerText(item.name||'Cliente')}</b></div><div class="line">Valor contratado: <b>${brl(item.total||item.amount)}</b></div><div class="line">Parcelamento: <b>${Number(item.installments)||dates.length||1}x</b></div><div class="line">Status: <b>${escapeOwnerText(item.status||'Aceita')}</b></div><h3>Parcelas</h3>${dates.map((d,i)=>`<div class="line">${i+1}ª parcela • ${escapeOwnerText(d)} • ${brl(parts[i])} • ${escapeOwnerText(pays[i]||'Não pago')}</div>`).join('')}<p class="note">Este documento é um extrato informativo gerado pelo JapaBank. Não substitui comprovante bancário nem confirma transferência Pix.</p></html>`);w.document.close();w.print();});
 
+ $("downloadAcceptedExtract").addEventListener("click",()=>{
+  const generated=new Date().toLocaleString("pt-BR");
+  const html=`<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Extrato JapaBank</title><style>*{box-sizing:border-box}body{margin:0;padding:32px;background:#f2f5f8;color:#15283b;font:14px Arial,sans-serif}.sheet{max-width:760px;margin:auto;background:#fff;border-radius:20px;padding:34px;box-shadow:0 12px 40px #14283b18}.brand{color:#164c50;font-weight:900;letter-spacing:2px;font-size:20px}.sub{color:#6c7e8e;font-size:12px}.hero{margin:24px 0;padding:22px;border-radius:16px;background:#102b43;color:#fff}.hero small{color:#a8e8d2;letter-spacing:1px}.hero strong{display:block;font-size:32px;margin:9px 0}.line{display:flex;justify-content:space-between;gap:15px;padding:13px 0;border-bottom:1px solid #e6edf1}.line span{color:#647789}.section{margin-top:25px;font-weight:800;color:#17434a}.note{margin-top:25px;padding:14px;background:#f1f6f7;border-radius:12px;color:#607384;font-size:11px;line-height:1.6}@media print{body{padding:0;background:#fff}.sheet{box-shadow:none}}</style><div class="sheet"><div class="brand">JAPA BANK</div><div class="sub">EXTRATO DE CRÉDITO • DOCUMENTO INFORMATIVO</div><p class="sub">Emitido em ${generated}</p><div class="hero"><small>VALOR TOTAL CONTRATADO</small><strong>${brl(item.total||item.amount)}</strong><span>${escapeOwnerText(item.status||"Aceita")} • ${Number(item.installments)||dates.length||1} parcela(s)</span></div><div class="line"><span>Titular</span><b>${escapeOwnerText(item.name||"Cliente")}</b></div><div class="line"><span>Valor solicitado</span><b>${escapeOwnerText(item.amount||"")}</b></div><div class="line"><span>Data da solicitação</span><b>${escapeOwnerText(item.date||"")}</b></div><div class="section">MOVIMENTAÇÃO DAS PARCELAS</div>${dates.map((d,i)=>`<div class="line"><span>${i+1}ª parcela • ${escapeOwnerText(d)}</span><b>${brl(parts[i])} • ${escapeOwnerText(pays[i]||"Não pago")}</b></div>`).join("")}<div class="note">Este extrato é informativo e foi gerado pelo JapaBank. Não substitui comprovante bancário nem confirma transferência Pix. Confira os dados e os pagamentos diretamente com a instituição responsável.</div></div></html>`;
+  const blob=new Blob([html],{type:"text/html;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");
+  a.href=url;a.download="JapaBank-extrato-"+String(item.id||"credito").slice(0,12)+".html";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);
+ });
 
 }
 $("historyList").addEventListener("click",e=>{const b=e.target.closest("button[data-open-extract]");if(b)openAcceptedExtract(b.dataset.openExtract);});
@@ -1248,33 +993,6 @@ $("hideMoneyToggle")?.addEventListener("change",e=>{localStorage.setItem('japaba
 if(localStorage.getItem('japabank_hide_money')==='1')document.body.classList.add('hide-money');
 $("clientSettingsModal")?.addEventListener("click",e=>{if(e.target.id==="clientSettingsModal")e.currentTarget.style.display="none";});
 
-// Pix interface: clearly marked as pending a regulated provider; never creates fake transfers or receipts.
-const pixModal=$("pixModal");
-function openPixModal(mode){
- const send=$("pixSendFields"),receive=$("pixReceiveFields"),receipts=$("pixReceiptFields"),result=$("pixResult");
- send.style.display=mode==="send"?"block":"none";receive.style.display=mode==="receive"||mode==="copy"?"block":"none";receipts.style.display=mode==="receipts"?"block":"none";result.style.display="none";
- $("pixModalTitle").textContent=mode==="send"?"Enviar Pix":mode==="receive"?"Receber Pix":mode==="copy"?"Minha chave Pix":"Comprovantes Pix";
- $("pixModalIntro").textContent=mode==="send"?"Confira os dados com atenção. O envio real será habilitado somente após integração com um provedor Pix.":"Esta função será liberada quando a conta transacional e a chave Pix estiverem configuradas e validadas.";
- pixModal.dataset.mode=mode;pixModal.style.display="flex";
-}
-document.querySelectorAll("[data-pix-action]").forEach(btn=>btn.addEventListener("click",()=>{
- const action=btn.dataset.pixAction;
- if(action==="mini-banker"){
-  const message="Olá! Quero falar com o mini banqueiro do JapaBank.";
-  window.open(`https://wa.me/${RECEIPT_WHATSAPP}?text=${encodeURIComponent(message)}`,"_blank","noopener");
-  return;
- }
- openPixModal(action);
-}));
-$("pixCloseButton")?.addEventListener("click",()=>pixModal.style.display="none");
-pixModal?.addEventListener("click",e=>{if(e.target===pixModal)pixModal.style.display="none";});
-$("pixPrepareButton")?.addEventListener("click",()=>{
- const key=$("pixRecipientKey").value.trim(),amount=Number($("pixTransferAmount").value.replace(/\./g,"").replace(",","."));
- const result=$("pixResult");result.style.display="block";
- if(key.length<5||!Number.isFinite(amount)||amount<=0){result.textContent="Informe uma chave Pix válida e um valor maior que zero.";return;}
- result.textContent="Dados preenchidos. Nenhuma transferência foi enviada, nenhum valor foi debitado e nenhum comprovante foi emitido. Para ativar o envio, falta conectar o JapaBank a um provedor Pix e validar o beneficiário no servidor.";
-});
-
 updateDueDateFields();
 calc();
 if(!(new URLSearchParams(location.search).get("mode")==="resetPassword"&&new URLSearchParams(location.search).get("oobCode")))setScreen("login");
@@ -1287,26 +1005,40 @@ auth.onAuthStateChanged(async user=>{
   else{window.currentAccount={id:user.uid,uid:user.uid,name:displayNameOnly(currentProfile.name||user.displayName||"Cliente"),email:user.email,cpf:currentProfile.cpf||""};$("fullname").value=window.currentAccount.name;$("cpf").value=window.currentAccount.cpf;showClientGreeting(window.currentAccount.name);setScreen("app");startClientListeners(user.uid);}
  }catch(e){console.error("Falha ao restaurar sessão",e);}
 });
-
-// Atualiza os encargos exibidos enquanto o cliente mantém o aplicativo aberto.
-setInterval(()=>{if(auth.currentUser && $("clientApp")?.style.display!=="none")renderClientFinance();},60000);
-document.addEventListener("visibilitychange",()=>{if(!document.hidden && auth.currentUser && $("clientApp")?.style.display!=="none")renderClientFinance();});
 </script>
 
-<style id="japabank-client-cleanup">
-#clientApp #calculatorSection,#clientApp>.hero,#clientApp main>.card:not(#requestCreditCard){display:none!important}
-#clientApp .module-grid{grid-template-columns:1fr}
-#clientApp #clientExportReport{min-height:48px;font-weight:800}
-#clientApp .limit-review-card .error{white-space:normal;line-height:1.5}
-</style>
+
+<script id="japabank-experience">
+(function(){
+  const toast=(message)=>{const el=document.getElementById('jbToast');if(!el)return;el.textContent=message;el.classList.add('show');clearTimeout(window.__jbToastTimer);window.__jbToastTimer=setTimeout(()=>el.classList.remove('show'),2600);};
+  window.jbToast=toast;
+  // Splash: short branded opening, then reveal the existing login/app screen.
+  window.addEventListener('load',()=>setTimeout(()=>document.getElementById('jbSplash')?.classList.add('hide'),1250),{once:true});
+  // Soft interface sounds are synthesized locally; no audio files or tracking are used.
+  let audioCtx=null,lastSound=0;
+  function playTap(){try{const now=Date.now();if(now-lastSound<75)return;lastSound=now;audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();if(audioCtx.state==='suspended')audioCtx.resume();const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.type='sine';osc.frequency.setValueAtTime(640,audioCtx.currentTime);osc.frequency.exponentialRampToValueAtTime(430,audioCtx.currentTime+.055);gain.gain.setValueAtTime(.0001,audioCtx.currentTime);gain.gain.exponentialRampToValueAtTime(.045,audioCtx.currentTime+.008);gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.075);osc.connect(gain);gain.connect(audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+.08);}catch(e){}}
+  document.addEventListener('click',e=>{const b=e.target.closest('button,[role="button"]');if(b&&!b.disabled)playTap();},true);
+  // Browser notifications are opt-in and work while this site/PWA is allowed by the browser.
+  const btn=document.createElement('button');btn.id='jbAlertButton';btn.type='button';btn.textContent='Ativar notificações';document.body.appendChild(btn);
+  const supported='Notification' in window;
+  function notify(title,body,tag){if(!supported||Notification.permission!=='granted')return;try{new Notification(title,{body,tag:tag||'japabank-'+title,icon:'./icons/icon-192.png',badge:'./icons/icon-192.png'});}catch(e){}}
+  btn.addEventListener('click',async()=>{if(!supported){toast('Este navegador não oferece notificações.');return;}try{const permission=await Notification.requestPermission();if(permission==='granted'){btn.textContent='Notificações ativadas ✓';btn.classList.add('enabled');toast('Alertas do JapaBank ativados neste dispositivo.');scanDueDates();}else toast('Permissão de notificações não concedida.');}catch(e){toast('Não foi possível ativar as notificações.');}});
+  if(supported&&Notification.permission==='granted'){btn.textContent='Notificações ativadas ✓';btn.classList.add('enabled');}
+  function scanDueDates(){if(!Array.isArray(window.requestCache)||!window.requestCache.length)return;const today=new Date();today.setHours(12,0,0,0);window.requestCache.forEach(item=>{if(item.status!=='Aceita')return;const dates=Array.isArray(item.dueDates)?item.dueDates:[];const pays=Array.isArray(item.installmentPayments)?item.installmentPayments:[];dates.forEach((iso,i)=>{if(pays[i]==='Pago')return;const d=new Date(String(iso)+'T12:00:00');if(Number.isNaN(d.getTime()))return;const days=Math.round((d-today)/86400000);if(days<0||days<=3){const key='jb_due_'+item.uid+'_'+item.id+'_'+i+'_'+today.toISOString().slice(0,10);if(localStorage.getItem(key))return;localStorage.setItem(key,'1');notify(days<0?'Parcela em atraso':'Vencimento se aproximando',days<0?`A parcela ${i+1} do seu crédito está vencida.`:days===0?`A parcela ${i+1} vence hoje.`:`A parcela ${i+1} vence em ${days} dia(s).` ,key);}});});}
+  window.jbScanDueDates=scanDueDates;
+  window.setInterval(scanDueDates,60000);
+  window.jbNotify=notify;
+})();
+</script>
 
 <script>
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./service-worker.js").catch(err => console.error("Falha ao registrar o app:", err));
+    navigator.serviceWorker.register("./service-worker.js").catch((error) => {
+      console.error("Falha ao registrar o service worker:", error);
+    });
   });
 }
 </script>
-
-</body>
+\n</body>
 </html>
