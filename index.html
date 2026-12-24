@@ -3,13 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0b1929">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="icon" type="image/png" href="./icons/icon-192.png">
-  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+<meta name="theme-color" content="#081321">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
 <meta name="description" content="JapaBank — painel financeiro, solicitações, extratos e controle de parcelas.">
 <title>JapaBank</title>
 <style>
@@ -1112,7 +1108,16 @@ function exportClientReport(){
   return `<section class="loan"><div class="loanhead"><div><small>REGISTRO ${String(i+1).padStart(2,'0')}</small><h2>Movimentação de crédito</h2></div><span class="status">${esc(r.status||'Pendente')}</span></div><div class="grid"><div><small>Valor solicitado</small><strong>${esc(r.amount||'—')}</strong></div><div><small>Total contratado</small><strong>${esc(r.total||'—')}</strong></div><div><small>Parcelamento</small><strong>${Number(r.installments)||1}x</strong></div><div><small>Situação</small><strong>${esc(r.paymentStatus||'Não pago')}</strong></div></div><p class="date">Solicitado em: ${esc(r.date||'Data não informada')} • Chave/identificação: ${esc(r.id||'—')}</p>${dates?`<h3>Parcelas, vencimentos e encargos</h3><table><thead><tr><th>Parcela</th><th>Vencimento</th><th>Valor base</th><th>Atraso</th><th>Encargos</th><th>Saldo atual</th><th>Pagamento</th></tr></thead><tbody>${dates}</tbody></table>`:'<p class="date">Sem parcelas cadastradas.</p>'}</section>`;
  }).join(''):'<p class="empty">Ainda não existem movimentações para exibir.</p>';
  const customer= currentProfile?.name||getAccount()?.name||auth.currentUser?.displayName||'Cliente';
- const html=`<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Extrato JapaBank</title><style>*{box-sizing:border-box}body{margin:0;background:#edf2f5;color:#172536;font:14px Arial,sans-serif;padding:28px}.page{max-width:900px;margin:auto}.brand{background:linear-gradient(120deg,#0c1b2a,#123c3b);color:#fff;border-radius:18px;padding:25px 28px}.brand b{font-size:25px;letter-spacing:1px}.brand b span{color:#68dfb6}.brand p{color:#c4d3df;margin:7px 0 0}.title{margin:24px 0 14px}.title h1{font-size:27px;margin:0 0 5px}.title p,.date{color:#68798a;font-size:12px}.identity,.stat,.loan{background:#fff;border:1px solid #dce4ea;border-radius:15px;padding:16px}.identity{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.identity strong{display:block;margin-top:5px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}.stat small,.grid small,.loanhead small{display:block;color:#728294;font-size:10px;text-transform:uppercase;letter-spacing:.7px}.stat strong{display:block;font-size:19px;margin-top:6px}.loan{margin:14px 0;break-inside:avoid}.loanhead{display:flex;justify-content:space-between;align-items:center}.loanhead h2{font-size:17px;margin:5px 0}.status{background:#e8f5ef;color:#137653;border-radius:99px;padding:7px 11px;font-size:11px;font-weight:bold}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:15px 0}.grid>div{background:#f4f7f9;border-radius:10px;padding:10px}.grid strong{display:block;margin-top:6px;font-size:13px}h3{font-size:13px;margin:16px 0 8px}table{width:100%;border-collapse:collapse;font-size:11px}th,td{text-align:left;padding:9px 6px;border-bottom:1px solid #e6ebef}th{color:#718092;font-size:9px;text-transform:uppercase}.paid{color:#16845f;font-weight:bold}.open{color:#9b6b1b}.empty{background:#fff;padding:25px;border-radius:12px;text-align:center}.foot{margin-top:24px;padding:14px 0;border-top:1px solid #d8e0e6;color:#718092;font-size:10px;line-height:1.6}@media(max-width:650px){body{padding:12px}.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,1fr)}.brand{padding:20px}.loan{padding:12px}table{font-size:9px}th,td{padding:6px 3px}}@media print{body{background:#fff;padding:0}.page{max-width:none}.loan,.stat,.identity{break-inside:avoid}.no-print{display:none!important}}</style></head><body><main class="page"><header class="brand"><b>JAPA<span>BANK</span></b><p>Extrato financeiro • Documento de acompanhamento</p></header><div class="title"><h1>Extrato e movimentações</h1><p>Emitido em ${new Date().toLocaleString('pt-BR')} • Valores em reais (BRL).</p></div><section class="identity"><div><small>TITULAR</small><strong>${esc(customer)}</strong></div><div><small>IDENTIFICAÇÃO DA CONTA</small><strong>${esc(auth.currentUser?.email||'Não informado')}</strong></div></section><div class="stats"><div class="stat"><small>Total contratado</small><strong>${brl(contracted)}</strong></div><div class="stat"><small>Pagamentos registrados</small><strong>${brl(paid)}</strong></div><div class="stat"><small>Saldo em aberto atualizado</small><strong>${brl(open)}</strong></div><div class="stat"><small>Encargos calculados</small><strong>${brl(charges)}</strong></div></div>${cards}<footer class="foot">Documento informativo gerado a partir dos registros disponíveis no JapaBank no momento da emissão. Encargos só são exibidos quando previstos nas condições aceitas e habilitados para o contrato. Pagamentos registrados no aplicativo não constituem, por si só, confirmação bancária.<br><button class="no-print" onclick="window.print()" style="margin-top:12px;padding:12px 18px;background:#0c8065;color:white;border:0;border-radius:9px;font-weight:bold">Salvar / baixar como PDF</button></footer></main><script>window.addEventListener('load',()=>setTimeout(()=>window.print(),350));<\/script></body></html>`;
+ const html=`<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Extrato JapaBank</title><style>*{box-sizing:border-box}body{margin:0;background:#edf2f5;color:#172536;font:14px Arial,sans-serif;padding:28px}.page{max-width:900px;margin:auto}.brand{background:linear-gradient(120deg,#0c1b2a,#123c3b);color:#fff;border-radius:18px;padding:25px 28px}.brand b{font-size:25px;letter-spacing:1px}.brand b span{color:#68dfb6}.brand p{color:#c4d3df;margin:7px 0 0}.title{margin:24px 0 14px}.title h1{font-size:27px;margin:0 0 5px}.title p,.date{color:#68798a;font-size:12px}.identity,.stat,.loan{background:#fff;border:1px solid #dce4ea;border-radius:15px;padding:16px}.identity{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.identity strong{display:block;margin-top:5px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}.stat small,.grid small,.loanhead small{display:block;color:#728294;font-size:10px;text-transform:uppercase;letter-spacing:.7px}.stat strong{display:block;font-size:19px;margin-top:6px}.loan{margin:14px 0;break-inside:avoid}.loanhead{display:flex;justify-content:space-between;align-items:center}.loanhead h2{font-size:17px;margin:5px 0}.status{background:#e8f5ef;color:#137653;border-radius:99px;padding:7px 11px;font-size:11px;font-weight:bold}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:15px 0}.grid>div{background:#f4f7f9;border-radius:10px;padding:10px}.grid strong{display:block;margin-top:6px;font-size:13px}h3{font-size:13px;margin:16px 0 8px}table{width:100%;border-collapse:collapse;font-size:11px}th,td{text-align:left;padding:9px 6px;border-bottom:1px solid #e6ebef}th{color:#718092;font-size:9px;text-transform:uppercase}.paid{color:#16845f;font-weight:bold}.open{color:#9b6b1b}.empty{background:#fff;padding:25px;border-radius:12px;text-align:center}.foot{margin-top:24px;padding:14px 0;border-top:1px solid #d8e0e6;color:#718092;font-size:10px;line-height:1.6}@media(max-width:650px){body{padding:12px}.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,1fr)}.brand{padding:20px}.loan{padding:12px}table{font-size:9px}th,td{padding:6px 3px}}@media print{body{background:#fff;padding:0}.page{max-width:none}.loan,.stat,.identity{break-inside:avoid}.no-print{display:none!important}}</style></head><body><main class="page"><header class="brand"><b>JAPA<span>BANK</span></b><p>Extrato financeiro • Documento de acompanhamento</p></header><div class="title"><h1>Extrato e movimentações</h1><p>Emitido em ${new Date().toLocaleString('pt-BR')} • Valores em reais (BRL).</p></div><section class="identity"><div><small>TITULAR</small><strong>${esc(customer)}</strong></div><div><small>IDENTIFICAÇÃO DA CONTA</small><strong>${esc(auth.currentUser?.email||'Não informado')}</strong></div></section><div class="stats"><div class="stat"><small>Total contratado</small><strong>${brl(contracted)}</strong></div><div class="stat"><small>Pagamentos registrados</small><strong>${brl(paid)}</strong></div><div class="stat"><small>Saldo em aberto atualizado</small><strong>${brl(open)}</strong></div><div class="stat"><small>Encargos calculados</small><strong>${brl(charges)}</strong></div></div>${cards}<footer class="foot">Documento informativo gerado a partir dos registros disponíveis no JapaBank no momento da emissão. Encargos só são exibidos quando previstos nas condições aceitas e habilitados para o contrato. Pagamentos registrados no aplicativo não constituem, por si só, confirmação bancária.<br><button class="no-print" onclick="window.print()" style="margin-top:12px;padding:12px 18px;background:#0c8065;color:white;border:0;border-radius:9px;font-weight:bold">Salvar / baixar como PDF</button></footer></main><script>window.addEventListener('load',()=>setTimeout(()=>window.print(),350));<\/script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js").catch(err => console.error("Falha ao registrar o app:", err));
+  });
+}
+</script>
+
+</body></html>`;
  const w=window.open('','_blank');
  if(w){w.document.open();w.document.write(html);w.document.close();}
  else{const blob=new Blob([html],{type:'text/html;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='Extrato-JapaBank.html';a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);}
@@ -1295,87 +1300,13 @@ document.addEventListener("visibilitychange",()=>{if(!document.hidden && auth.cu
 #clientApp .limit-review-card .error{white-space:normal;line-height:1.5}
 </style>
 
-<style id="japabank-final-polish">
-/* Interface refinement: lighter hierarchy, consistent controls and mobile ergonomics */
-:root{
- --jb-bg:#081525;--jb-card:#10243a;--jb-card2:#132b43;
- --jb-line:rgba(184,211,235,.13);--jb-accent:#65dfb8;--jb-text:#f4f8fc;
- --jb-muted:#9fb2c5;--jb-shadow:0 14px 38px rgba(0,0,0,.22)
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js").catch(err => console.error("Falha ao registrar o app:", err));
+  });
 }
-html{scroll-behavior:smooth}
-body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
-button,input,textarea,select{font:inherit}
-button{ -webkit-tap-highlight-color:transparent; }
-button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{
- outline:3px solid rgba(101,223,184,.55);outline-offset:2px
-}
-.card,.auth-card,.module-card,.pix-hub,.client-finance,.spending-card{
- box-shadow:var(--jb-shadow)
-}
-.auth-screen{min-height:100svh}
-.auth-card{border-radius:26px}
-.auth-card h1{line-height:1.08}
-.auth-card .field input,.field input,.field textarea,.field select{
- min-height:48px;border-radius:14px
-}
-.cta,.secondary,.navbar button,.owner-toolbar button,.pix-action{
- min-height:48px;transition:transform .16s ease,border-color .16s ease,filter .16s ease
-}
-.cta:hover{filter:brightness(1.06)}
-.cta:active,.secondary:active,.navbar button:active{transform:scale(.985)}
-.client-topline{gap:12px}
-#clientApp{padding-bottom:calc(28px + env(safe-area-inset-bottom))}
-#clientApp .pix-hub{border-radius:24px}
-#clientApp .pix-actions{gap:10px}
-#clientApp .pix-action{border-radius:17px;min-height:112px}
-#clientApp .finance-total{letter-spacing:-1.4px}
-#clientApp .spending-card{border-radius:18px}
-#clientApp .history-item{line-height:1.65}
-#ownerScreen .auth-card{max-width:1120px}
-#ownerScreen .owner-toolbar button{border-radius:13px}
-#ownerScreen .stat-tile{min-height:92px}
-#ownerScreen .owner-section-title{margin-top:28px}
-.error[style*="block"]{padding:10px 12px;background:#5b29331c;border:1px solid #d77b8a55;border-radius:12px}
-.notice-item,.invoice-item,.module-card,.request-card{overflow-wrap:anywhere}
-#pixModal,#acceptedDetailModal,#clientSettingsModal{padding:14px}
-#pixModal>*,#acceptedDetailModal>*,#clientSettingsModal>*{max-height:calc(100svh - 28px);overflow:auto}
-#requestCreditCard{scroll-margin-top:18px}
-.hide-money .finance-total,.hide-money .spending-card strong,
-.hide-money .summary .total,.hide-money .stat-tile strong{filter:blur(8px);user-select:none}
-@media(min-width:900px){
- #clientApp .pix-hub,#clientApp .client-finance{padding:26px}
- #clientApp .module-grid{gap:16px}
-}
-@media(max-width:650px){
- body{padding:12px 10px calc(26px + env(safe-area-inset-bottom))}
- .top{align-items:center}
- .brand-word{font-size:18px}
- .secure{font-size:10px}
- .auth-card{padding:22px}
- .auth-card h1{font-size:27px}
- .owner-overview{padding:16px}
- .stat-grid{gap:8px}
- .stat-tile{padding:12px}
- .stat-tile strong{font-size:19px}
- #clientApp .pix-actions{grid-template-columns:repeat(2,minmax(0,1fr))}
- #clientApp .pix-action{min-height:106px;padding:13px 9px}
- #clientApp .navbar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
- #clientApp .navbar button{min-width:0}
-}
-@media(prefers-reduced-motion:reduce){
- *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
-}
-</style>
-
-<script id="japabank-pwa">
-(() => {
-  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
-    window.addEventListener("load", () => {
-      navigator.serviceWorker.register("./service-worker.js").catch(err =>
-        console.warn("Não foi possível ativar o modo instalável:", err)
-      );
-    });
-  }
-})();
 </script>
-</body></html>
+
+</body>
+</html>
